@@ -591,6 +591,36 @@ def cmd_gold(args: argparse.Namespace) -> int:
 
 # ---------------------------------------------------------------- sample: khung qc2_sheet.csv
 QC2_HEADER = ["sample_id", "clip_id", "frame", "label_class", "qc_code", "severity", "note"]
+_SEV_RANK = {"nặng": 3, "chính": 2, "nhẹ": 1}
+
+
+def _finding_track_ids(track_str: str) -> list[int]:
+    """Tách mọi mã track từ chuỗi đơn ('54') lẫn dạng cặp ('33->54', '1,2')."""
+    return [int(m) for m in re.findall(r"\d+", track_str)]
+
+
+def index_lint_findings(base: str, findings: list[Finding]) -> dict[tuple[str, int, int], Finding]:
+    """Ánh xạ (file, track_id, frame) -> lỗi nghiêm trọng nhất; giữ cả track nguồn & đích của QCV-21."""
+    lint_by: dict[tuple[str, int, int], Finding] = {}
+    lint_by_track: dict[tuple[str, int], Finding] = {}
+    for x in findings:
+        if x.severity == "cảnh báo":
+            continue
+        rank = _SEV_RANK.get(x.severity, 0)
+        for tid in _finding_track_ids(x.track):
+            key = (base, tid, x.frame)
+            prev = lint_by.get(key)
+            if prev is None or rank > _SEV_RANK.get(prev.severity, 0):
+                lint_by[key] = x
+            tkey = (base, tid)
+            prev_t = lint_by_track.get(tkey)
+            if prev_t is None or rank > _SEV_RANK.get(prev_t.severity, 0):
+                lint_by_track[tkey] = x
+    # Gắn lỗi mức track (ví dụ QCV-21) cho cả track nguồn ở frame kết thúc của nó
+    for (b, tid), x in lint_by_track.items():
+        if x.qc_code == "QCV-21":
+            lint_by.setdefault((b, tid, -1), x)
+    return lint_by
 
 
 def cmd_sample(args: argparse.Namespace) -> int:
@@ -606,9 +636,7 @@ def cmd_sample(args: argparse.Namespace) -> int:
             continue
         tracks, _, _ = read_cvat(p)
         pool += [(c, base, t) for t in tracks if t.visible()]
-        for x in lint_file(p):
-            if x.severity != "cảnh báo" and x.track.isdigit():
-                lint_by.setdefault((base, int(x.track), x.frame), x)
+        lint_by.update(index_lint_findings(base, lint_file(p)))
     if not pool:
         print("Không có track nào để lấy mẫu. Kiểm lại thư mục và --clips.")
         return 1
@@ -630,7 +658,7 @@ def cmd_sample(args: argparse.Namespace) -> int:
             if not vis:
                 by_clip[c].pop(0)
                 continue
-            flagged = [s for s in vis if (base, tr.tid, s.frame) in lint_by]
+            flagged = [s for s in vis if (base, tr.tid, s.frame) in lint_by or (base, tr.tid, -1) in lint_by]
             s = flagged[0] if flagged else rng.choice(vis)
             used.add((base, tr.tid, s.frame))
             picked.append((clip, base, tr, s))
@@ -646,7 +674,7 @@ def cmd_sample(args: argparse.Namespace) -> int:
         w = csv.writer(f)
         w.writerow(QC2_HEADER)
         for k, (clip, base, tr, s) in enumerate(picked, 1):
-            x = lint_by.get((base, tr.tid, s.frame))
+            x = lint_by.get((base, tr.tid, s.frame)) or lint_by.get((base, tr.tid, -1))
             code, sev = (x.qc_code, "") if x else ("", "")
             note = f"track={tr.tid} file={base}" + (f" | lint: {x.detail}" if x else "")
             w.writerow([f"S{k:03d}", clip, s.frame, tr.label, code, sev, note])
@@ -891,7 +919,13 @@ def cmd_selftest(_: argparse.Namespace) -> int:
             assert decide(*inp)[0] == exp, (inp, decide(*inp))
         print("[ĐẠT] 8. Luật: 50 nhãn -> Kiểm thêm; 3/60 chính (5,00%) -> Release; 4/60 (6,67%) -> Rework; "
               "1 nặng -> Rework; 1 mơ hồ -> Hold")
-    print("Tất cả 8 ví dụ tính tay đều khớp.")
+
+        # 9. index_lint_findings bắt được lỗi QCV-21 dạng cặp '1->2' cho cả track 1 lẫn track 2.
+        idx_map = index_lint_findings("c05_c.xml", lc)
+        assert ("c05_c.xml", 2, 7) in idx_map and idx_map[("c05_c.xml", 2, 7)].qc_code == "QCV-21"
+        assert ("c05_c.xml", 1, -1) in idx_map and idx_map[("c05_c.xml", 1, -1)].qc_code == "QCV-21"
+        print("[ĐẠT] 9. sample bắt đúng lỗi QCV-21 dạng cặp '1->2' (không bỏ sót như isdigit)")
+    print("Tất cả 9 ví dụ tính tay đều khớp.")
     return 0
 
 
