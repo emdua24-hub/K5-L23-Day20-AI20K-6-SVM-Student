@@ -61,6 +61,40 @@ Loại commit: `data` (frame, nguồn), `docs` (guideline, báo cáo), `qc` (phi
 
 **Export bản Round 1 của `c01` và `c02` với hậu tố `_v0` ngay khi xong Task 3**, trước khi Round 2 ghi đè. Không có bản `_v0` thì không chứng minh được F1 cải thiện từ v0 sang v1, mất 12 điểm mục đồng thuận.
 
+## 4b. Round 2 — ai gán, đặt tên thế nào (P5 chốt)
+
+**Người gán Round 2 trên `c01` và `c02`: vẫn là P1, P2, P3.** Không đổi người.
+
+Lý do: `iaa_report.md` phải so v0 với v1 trên **cùng một bộ người gán**. Đổi sang P3/P4/P5 thì số liệu v1 lẫn hai biến — guideline đổi và người đổi — và không chứng minh được guideline v1 làm tăng đồng thuận.
+
+Việc đổi vai ở Task 6 vẫn giữ, nhưng là đổi vai *quản lý*, không đổi người gán:
+
+| Người | Vai Round 2 | Việc |
+|---|---|---|
+| P1 Huỳnh | Reviewer | Gán lại `c01`, `c02` theo v1 · kiểm chéo · chốt team-gold |
+| P2 Thái | Guideline owner | Gán lại `c01`, `c02` theo v1 **bằng track thật** · sửa `c05`, `c06` |
+| P3 Q.Tùng | Annotator | Gán lại `c01`, `c02` theo v1 · chạy IAA v1 |
+| P4 N.Q.Tùng | Annotator | Bản gán thứ 4 dùng làm cơ sở chốt team-gold |
+| P5 Hương | Reviewer | Phiếu QC 2 · theo dõi coach duyệt form · cập nhật `decision.md` |
+
+### Tên file Round 2
+
+| File | Ai xuất |
+|---|---|
+| `c01_P1.xml`, `c01_P2.xml`, `c01_P3.xml` | P1, P2, P3 |
+| `c02_P1.xml`, `c02_P2.xml`, `c02_P3.xml` | P1, P2, P3 |
+| `c01_gold.xml`, `c02_gold.xml` | P1 (Reviewer) chốt |
+
+**Không có hậu tố `_v0`** — hậu tố đó chỉ dành cho bản Round 1. Không ghi đè file `_v0`.
+
+Lệnh chạy IAA v1 sau khi đủ 6 file:
+
+```bash
+py -3.13 code/iaa.py --dir cvat_export --clips c01 c02
+```
+
+Không cần `--suffix`; mặc định `--annotators P1 P2 P3`. So với lệnh v0 chỉ khác ở chỗ bỏ `--suffix _v0`.
+
 Tổng số file trong `cvat_export/`: 8 clip riêng + 6 bản overlap Round 2 + 2 team-gold + 6 bản `_v0` = **22 file**.
 
 ## 5. Dữ liệu không commit
