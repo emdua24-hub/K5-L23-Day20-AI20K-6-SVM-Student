@@ -1,0 +1,107 @@
+[
+  {
+    "name": "lane",
+    "color": "#33ddff",
+    "type": "polyline",
+    "attributes": [
+      {
+        "name": "line_type",
+        "input_type": "select",
+        "mutable": false,
+        "default_value": "solid",
+        "values": ["solid", "dashed", "double", "unclear"]
+      },
+      {
+        "name": "line_color",
+        "input_type": "select",
+        "mutable": false,
+        "default_value": "white",
+        "values": ["white", "yellow", "unclear"]
+      },
+      {
+        "name": "occluded_by_vehicle",
+        "input_type": "checkbox",
+        "mutable": true,
+        "default_value": "false",
+        "values": ["false"]
+      }
+    ]
+  },
+  {
+    "name": "drivable",
+    "color": "#32b35b",
+    "type": "polygon",
+    "attributes": [
+      {
+        "name": "surface",
+        "input_type": "select",
+        "mutable": false,
+        "default_value": "asphalt",
+        "values": ["asphalt", "concrete", "dirt", "unclear"]
+      }
+    ]
+  },
+  {
+    "name": "traffic_light",
+    "color": "#ff6037",
+    "type": "rectangle",
+    "attributes": [
+      {
+        "name": "color",
+        "input_type": "select",
+        "mutable": true,
+        "default_value": "unclear",
+        "values": ["red", "yellow", "green", "off", "unclear"]
+      },
+      {
+        "name": "direction",
+        "input_type": "select",
+        "mutable": false,
+        "default_value": "straight",
+        "values": ["straight", "left", "right", "pedestrian", "unclear"]
+      },
+      {
+        "name": "occluded_by_vehicle",
+        "input_type": "checkbox",
+        "mutable": true,
+        "default_value": "false",
+        "values": ["false"]
+      }
+    ]
+  },
+  {
+    "name": "traffic_sign",
+    "color": "#fac800",
+    "type": "rectangle",
+    "attributes": [
+      {
+        "name": "sign_group",
+        "input_type": "select",
+        "mutable": false,
+        "default_value": "unclear",
+        "values": ["cam", "nguy_hiem", "hieu_lenh", "chi_dan", "phu", "unclear"]
+      },
+      {
+        "name": "occluded_by_vehicle",
+        "input_type": "checkbox",
+        "mutable": true,
+        "default_value": "false",
+        "values": ["false"]
+      }
+    ]
+  },
+  {
+    "name": "stop_line",
+    "color": "#c83538",
+    "type": "polyline",
+    "attributes": [
+      {
+        "name": "occluded_by_vehicle",
+        "input_type": "checkbox",
+        "mutable": true,
+        "default_value": "false",
+        "values": ["false"]
+      }
+    ]
+  }
+]
