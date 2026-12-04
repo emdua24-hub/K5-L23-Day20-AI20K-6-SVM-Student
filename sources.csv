@@ -1,11 +1,11 @@
 clip_id,video_file,source_type,url_or_owner,licence_or_consent,recorded_date,location,start_time,scene,conditions,overlap,note
-c01,v01.mp4,,,,,,00:00:00,,,yes,
-c02,v02.mp4,,,,,,00:00:00,,,yes,
-c03,v03.mp4,,,,,,00:00:00,,,,
-c04,v04.mp4,,,,,,00:00:00,,,,
-c05,v05.mp4,,,,,,00:00:00,,,,
-c06,v06.mp4,,,,,,00:00:00,,,,
-c07,v07.mp4,,,,,,00:00:00,,,,
-c08,v08.mp4,,,,,,00:00:00,,,,
-c09,v09.mp4,,,,,,00:00:00,,,,
-c10,v10.mp4,,,,,,00:00:00,,,,
+c01,v01.mp4,creative_commons,https://www.youtube.com/watch?v=6JuxWcAf-wM (Vietnam Silent Routes),CC BY,,Ha Noi,00:04:26,giao_lo_co_den,ngay,yes,raw/v01.mp4 la doan 04:05-04:35 cua video goc; cat tu giay 21 cua raw
+c02,v02.mp4,creative_commons,https://www.youtube.com/watch?v=ESAeLT-WZdY (Vietnam Silent Routes),CC BY,,Ha Noi,00:07:03,giao_lo_co_den,dem,yes,den do->xanh o khoang frame 010; raw/v02.mp4 la doan 06:55-07:30 cua video goc; cat tu giay 8 cua raw
+c03,v03.mp4,creative_commons,https://www.youtube.com/watch?v=kXP8FkaiArM (I Am Freeman),CC BY,,Ha Noi,00:03:38,duong_nhieu_cay_khong_vach_ro,ngay,,cat tu giay 1 cua raw/v03.mp4; dong ho xe + dien thoai o duoi khung = vung khong gan
+c04,v04.mp4,creative_commons,https://www.youtube.com/watch?v=_ZSF_SS2cNw (CUOC SONG HAI PHONG),CC BY,,Hai Phong,00:00:06,pho_dong_xe_khong_vach,ngay (nang),,cat tu giay 1 cua raw/v04.mp4; logo/chu cua kenh o goc tren trai = vung khong gan
+c05,v05.mp4,creative_commons,https://www.youtube.com/watch?v=-dmbiBVPVZg (Vietnam Silent Routes),CC BY,,Ha Noi,00:31:30,vach_ro + bien_bao,ngay,,dashed lane markings; painted road curbs; traffic signs
+c06,v06.mp4,creative_commons,https://www.youtube.com/watch?v=YQl9c5gCjhg (Vietnam Silent Routes),CC BY,,Ha Noi,00:24:30,giao_lo_co_den,dem,,den do->xanh (khoang frame 008); crosswalk; stop line
+c07,v07.mp4,creative_commons,https://youtu.be/lZCvNDGGYn8 (Bon Bon bon phuong),CC BY,2019-08-13,Ha Noi,00:01:31,giao_lo_co_den + vach_ro + vach_qua_duong + bien_cam,ngay (nang),,camera goc rong; nap capo + taplo nua duoi = vung khong gan
+c08,v08.mp4,creative_commons,https://youtu.be/LZEoQFyaRqA (Bon Bon bon phuong),CC BY,2019-08-07,Ha Noi,00:01:55,giao_lo_co_den + nhieu_bien,"ngay (am u, mat uot)",,camera goc rong; nap capo nua duoi = vung khong gan; nhieu bien quang cao de nham voi bien bao
+c09,v09.mp4,creative_commons,https://www.youtube.com/watch?v=uPjf1XKIuAk (Vietnam Silent Routes),CC BY,,Ha Noi,00:05:10,duong_do_thi_ha_dong,ngay,,raw/v09.mp4 la doan 05:00-05:30 cua video goc
+c10,v10.mp4,creative_commons,https://www.youtube.com/watch?v=0YeC6844WKY (Vietnam Silent Routes),CC BY,,Ha Noi,00:04:10,vanh_dai_3_nhieu_lan,ngay,,raw/v10.mp4 la doan 04:00-04:35 cua video goc
