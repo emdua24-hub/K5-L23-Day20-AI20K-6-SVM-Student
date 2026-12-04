@@ -1,61 +1,61 @@
 sample_id,clip_id,frame,label_class,qc_code,severity,note
 S001,c03,16,lane,,ok,track=1 file=c03_P1.xml | lint khong thay loi
 S002,c04,1,drivable,QCV-23,nhẹ,track=1 file=c04_P1.xml | lint: polygon giật 24.0 px (> 10 px). | nguon: code/check_track.py lint
-S003,c05,4,lane,QCV-21,chính,"track=54 file=c05_P2.xml | lint: Track #33 dừng ở f2, track #54 mở ở f4 cùng chỗ (vắng 1 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint"
-S004,c06,0,traffic_sign,QCV-21,chính,"track=0 file=c06_P2.xml | lint: Track #0 dừng ở f0, track #11 mở ở f1 cùng chỗ (vắng 0 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint"
+S003,c05,4,lane,QCV-21;QCV-21,chính,"track=54 file=c05_P2.xml | lint: Track #33 dừng ở f2, track #54 mở ở f4 cùng chỗ (vắng 1 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint | QCV-21: file gan moi frame mot track rieng (237 track / 237 shape)"
+S004,c06,0,traffic_sign,QCV-21;QCV-21,chính,"track=0 file=c06_P2.xml | lint: Track #0 dừng ở f0, track #11 mở ở f1 cùng chỗ (vắng 0 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint | QCV-21: file gan moi frame mot track rieng (119 track / 119 shape)"
 S005,c07,7,traffic_light,QCV-23,nhẹ,track=1 file=c07_P3.xml | lint: box giật 12.9 px (> 10 px). | nguon: code/check_track.py lint
 S006,c08,19,traffic_light,,ok,track=3 file=c08_P3.xml | lint khong thay loi
 S007,c09,11,traffic_sign,QCV-23,nhẹ,track=4 file=c09_P4.xml | lint: box giật 20.1 px (> 10 px). | nguon: code/check_track.py lint
 S008,c10,16,lane,,ok,track=2 file=c10_P5.xml | lint khong thay loi
 S009,c03,16,drivable,,ok,track=0 file=c03_P1.xml | lint khong thay loi
 S010,c04,1,traffic_sign,,ok,track=0 file=c04_P1.xml | lint khong thay loi
-S011,c05,8,lane,QCV-21,chính,"track=94 file=c05_P2.xml | lint: Track #33 dừng ở f2, track #94 mở ở f8 cùng chỗ (vắng 5 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint"
-S012,c06,1,stop_line,,ok,"track=12 file=c06_P2.xml | track 1 frame (canh bao QCV-24, khong ghep duoc cap QCV-21)"
+S011,c05,8,lane,QCV-21;QCV-21,chính,"track=94 file=c05_P2.xml | lint: Track #33 dừng ở f2, track #94 mở ở f8 cùng chỗ (vắng 5 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint | QCV-21: file gan moi frame mot track rieng (237 track / 237 shape)"
+S012,c06,1,stop_line,QCV-21,chính,"track=12 file=c06_P2.xml | track 1 frame (canh bao QCV-24, khong ghep duoc cap QCV-21) | QCV-21: file gan moi frame mot track rieng (119 track / 119 shape)"
 S013,c07,13,drivable,QCV-23,nhẹ,track=4 file=c07_P3.xml | lint: polygon giật 11.0 px (> 10 px). | nguon: code/check_track.py lint
 S014,c08,13,traffic_light,,ok,track=0 file=c08_P3.xml | lint khong thay loi
 S015,c09,10,traffic_sign,QCV-23,nhẹ,track=3 file=c09_P4.xml | lint: box giật 10.3 px (> 10 px). | nguon: code/check_track.py lint
 S016,c10,18,lane,,ok,track=0 file=c10_P5.xml | lint khong thay loi
 S017,c03,2,lane,,ok,track=1 file=c03_P1.xml | lint khong thay loi
 S018,c04,1,drivable,QCV-23,nhẹ,track=3 file=c04_P1.xml | lint: polygon giật 70.1 px (> 10 px). | nguon: code/check_track.py lint
-S019,c05,8,traffic_sign,QCV-21,chính,"track=97 file=c05_P2.xml | lint: Track #63 dừng ở f5, track #97 mở ở f8 cùng chỗ (vắng 2 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint"
-S020,c06,15,traffic_sign,QCV-21,chính,"track=95 file=c06_P2.xml | lint: Track #57 dừng ở f9, track #95 mở ở f15 cùng chỗ (vắng 5 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint"
+S019,c05,8,traffic_sign,QCV-21;QCV-21,chính,"track=97 file=c05_P2.xml | lint: Track #63 dừng ở f5, track #97 mở ở f8 cùng chỗ (vắng 2 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint | QCV-21: file gan moi frame mot track rieng (237 track / 237 shape)"
+S020,c06,15,traffic_sign,QCV-21;QCV-21,chính,"track=95 file=c06_P2.xml | lint: Track #57 dừng ở f9, track #95 mở ở f15 cùng chỗ (vắng 5 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint | QCV-21: file gan moi frame mot track rieng (119 track / 119 shape)"
 S021,c07,14,lane,,ok,track=5 file=c07_P3.xml | lint khong thay loi
 S022,c08,13,traffic_light,,ok,track=4 file=c08_P3.xml | lint khong thay loi
 S023,c09,10,traffic_sign,QCV-23,nhẹ,track=2 file=c09_P4.xml | lint: box giật 11.3 px (> 10 px). | nguon: code/check_track.py lint
 S024,c10,1,drivable,,ok,track=3 file=c10_P5.xml | lint khong thay loi
 S025,c03,5,drivable,,ok,track=0 file=c03_P1.xml | lint khong thay loi
 S026,c04,1,drivable,QCV-23,nhẹ,track=2 file=c04_P1.xml | lint: polygon giật 29.1 px (> 10 px). | nguon: code/check_track.py lint
-S027,c05,19,traffic_light,,ok,"track=228 file=c05_P2.xml | track 1 frame (canh bao QCV-24, khong ghep duoc cap QCV-21)"
-S028,c06,4,traffic_light,QCV-21,chính,"track=28 file=c06_P2.xml | lint: Track #2 dừng ở f0, track #28 mở ở f4 cùng chỗ (vắng 3 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint"
+S027,c05,19,traffic_light,QCV-21,chính,"track=228 file=c05_P2.xml | track 1 frame (canh bao QCV-24, khong ghep duoc cap QCV-21) | QCV-21: file gan moi frame mot track rieng (237 track / 237 shape)"
+S028,c06,4,traffic_light,QCV-21;QCV-21,chính,"track=28 file=c06_P2.xml | lint: Track #2 dừng ở f0, track #28 mở ở f4 cùng chỗ (vắng 3 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint | QCV-21: file gan moi frame mot track rieng (119 track / 119 shape)"
 S029,c07,10,traffic_sign,QCV-23,nhẹ,track=2 file=c07_P3.xml | lint: box giật 11.0 px (> 10 px). | nguon: code/check_track.py lint
 S030,c08,15,traffic_light,,ok,track=2 file=c08_P3.xml | lint khong thay loi
 S031,c09,1,drivable,QCV-23,nhẹ,track=1 file=c09_P4.xml | lint: polygon giật 41.8 px (> 10 px). | nguon: code/check_track.py lint
 S032,c10,19,lane,,ok,track=1 file=c10_P5.xml | lint khong thay loi
 S033,c03,10,lane,,ok,track=1 file=c03_P1.xml | lint khong thay loi
 S034,c04,2,drivable,QCV-23,nhẹ,track=1 file=c04_P1.xml | lint: polygon giật 17.7 px (> 10 px). | nguon: code/check_track.py lint
-S035,c05,10,traffic_sign,QCV-21,chính,"track=118 file=c05_P2.xml | lint: Track #73 dừng ở f6, track #118 mở ở f10 cùng chỗ (vắng 3 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint"
-S036,c06,6,traffic_light,QCV-21,chính,"track=38 file=c06_P2.xml | lint: Track #24 dừng ở f3, track #38 mở ở f6 cùng chỗ (vắng 2 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint"
+S035,c05,10,traffic_sign,QCV-21;QCV-21,chính,"track=118 file=c05_P2.xml | lint: Track #73 dừng ở f6, track #118 mở ở f10 cùng chỗ (vắng 3 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint | QCV-21: file gan moi frame mot track rieng (237 track / 237 shape)"
+S036,c06,6,traffic_light,QCV-21;QCV-21,chính,"track=38 file=c06_P2.xml | lint: Track #24 dừng ở f3, track #38 mở ở f6 cùng chỗ (vắng 2 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint | QCV-21: file gan moi frame mot track rieng (119 track / 119 shape)"
 S037,c07,8,traffic_light,QCV-23,nhẹ,track=0 file=c07_P3.xml | lint: box giật 18.1 px (> 10 px). | nguon: code/check_track.py lint
 S038,c08,8,traffic_light,,ok,track=1 file=c08_P3.xml | lint khong thay loi
 S039,c09,12,traffic_sign,QCV-23,nhẹ,track=4 file=c09_P4.xml | lint: box giật 52.5 px (> 10 px). | nguon: code/check_track.py lint
 S040,c10,7,lane,,ok,track=2 file=c10_P5.xml | lint khong thay loi
 S041,c03,3,drivable,,ok,track=0 file=c03_P1.xml | lint khong thay loi
 S042,c04,4,traffic_sign,,ok,track=0 file=c04_P1.xml | lint khong thay loi
-S043,c05,5,traffic_light,,ok,"track=58 file=c05_P2.xml | track 1 frame (canh bao QCV-24, khong ghep duoc cap QCV-21)"
-S044,c06,19,traffic_sign,QCV-21,chính,"track=114 file=c06_P2.xml | lint: Track #91 dừng ở f14, track #114 mở ở f19 cùng chỗ (vắng 4 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint"
+S043,c05,5,traffic_light,QCV-21,chính,"track=58 file=c05_P2.xml | track 1 frame (canh bao QCV-24, khong ghep duoc cap QCV-21) | QCV-21: file gan moi frame mot track rieng (237 track / 237 shape)"
+S044,c06,19,traffic_sign,QCV-21;QCV-21,chính,"track=114 file=c06_P2.xml | lint: Track #91 dừng ở f14, track #114 mở ở f19 cùng chỗ (vắng 4 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint | QCV-21: file gan moi frame mot track rieng (119 track / 119 shape)"
 S045,c07,13,lane,QCV-23,nhẹ,track=6 file=c07_P3.xml | lint: polyline giật 25.1 px (> 10 px). | nguon: code/check_track.py lint
 S046,c08,10,drivable,,ok,track=5 file=c08_P3.xml | lint khong thay loi
 S047,c09,11,traffic_sign,QCV-23,nhẹ,track=3 file=c09_P4.xml | lint: box giật 20.8 px (> 10 px). | nguon: code/check_track.py lint
 S048,c10,7,lane,,ok,track=0 file=c10_P5.xml | lint khong thay loi
 S049,c03,6,lane,,ok,track=1 file=c03_P1.xml | lint khong thay loi
 S050,c04,2,drivable,QCV-23,nhẹ,track=3 file=c04_P1.xml | lint: polygon giật 63.7 px (> 10 px). | nguon: code/check_track.py lint
-S051,c05,0,traffic_sign,QCV-21,chính,"track=4 file=c05_P2.xml | lint: Track #4 dừng ở f0, track #16 mở ở f1 cùng chỗ (vắng 0 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint"
-S052,c06,11,drivable,QCV-21,chính,"track=73 file=c06_P2.xml | lint: Track #45 dừng ở f7, track #73 mở ở f11 cùng chỗ (vắng 3 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint"
+S051,c05,0,traffic_sign,QCV-21;QCV-21,chính,"track=4 file=c05_P2.xml | lint: Track #4 dừng ở f0, track #16 mở ở f1 cùng chỗ (vắng 0 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint | QCV-21: file gan moi frame mot track rieng (237 track / 237 shape)"
+S052,c06,11,drivable,QCV-21;QCV-21,chính,"track=73 file=c06_P2.xml | lint: Track #45 dừng ở f7, track #73 mở ở f11 cùng chỗ (vắng 3 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint | QCV-21: file gan moi frame mot track rieng (119 track / 119 shape)"
 S053,c07,2,traffic_light,,ok,track=3 file=c07_P3.xml | lint khong thay loi
 S054,c08,16,traffic_light,,ok,track=3 file=c08_P3.xml | lint khong thay loi
 S055,c09,11,traffic_sign,QCV-23,nhẹ,track=2 file=c09_P4.xml | lint: box giật 21.6 px (> 10 px). | nguon: code/check_track.py lint
 S056,c10,0,drivable,,ok,track=3 file=c10_P5.xml | lint khong thay loi
 S057,c03,11,drivable,,ok,track=0 file=c03_P1.xml | lint khong thay loi
 S058,c04,2,drivable,QCV-23,nhẹ,track=2 file=c04_P1.xml | lint: polygon giật 64.2 px (> 10 px). | nguon: code/check_track.py lint
-S059,c05,16,traffic_sign,QCV-21,chính,"track=190 file=c05_P2.xml | lint: Track #151 dừng ở f13, track #190 mở ở f16 cùng chỗ (vắng 2 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint"
-S060,c06,3,traffic_sign,QCV-21,chính,"track=23 file=c06_P2.xml | lint: Track #6 dừng ở f0, track #23 mở ở f3 cùng chỗ (vắng 2 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint"
+S059,c05,16,traffic_sign,QCV-21;QCV-21,chính,"track=190 file=c05_P2.xml | lint: Track #151 dừng ở f13, track #190 mở ở f16 cùng chỗ (vắng 2 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint | QCV-21: file gan moi frame mot track rieng (237 track / 237 shape)"
+S060,c06,3,traffic_sign,QCV-21;QCV-21,chính,"track=23 file=c06_P2.xml | lint: Track #6 dừng ở f0, track #23 mở ở f3 cùng chỗ (vắng 2 frame <= 5). Nghi đứt ID: phải giữ track cũ. | nguon: code/check_track.py lint | QCV-21: file gan moi frame mot track rieng (119 track / 119 shape)"
