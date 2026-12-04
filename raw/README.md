@@ -27,4 +27,4 @@ ffmpeg -i "frames/c01/c01_%03d.jpg" -vf "tile=5x4" frames/c01/contact_sheet_c01.
 Clip thiếu nguồn hoặc giấy phép thì **không đưa vào CVAT** (QCD-25, lỗi nặng).
 
 Mọi task CVAT import `code/cvat_labels.json` qua tab **Raw**. Label config khác nhau giữa các task thì không đo được đồng thuận.
-Overlap clip `c01` và `c02`: tạo **một task riêng cho mỗi annotator** — `c01_ann1`, `c01_ann2`, `c01_ann3`, tương tự `c02`. Tổng 8 + 6 = 14 task.
+Overlap clip `c01` và `c02`: tạo **một task riêng cho mỗi annotator** — `c01_P1`, `c01_P2`, `c01_P3`, tương tự `c02`. Tổng 8 + 6 = 14 task.

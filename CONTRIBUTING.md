@@ -9,13 +9,13 @@ Không sửa file ngoài cột của mình. Thấy sai ở file người khác t
 | Người | File được sửa |
 |---|---|
 | P1 Phạm Huỳnh (Data lead) | `sources.csv`, `raw/`, `frames/`, `code/make_frames.py`, `code/check_data.py` |
-| P2 Trần Như Thái (A2) | `docs/prelabel_report.md`, `code/count_prelabel.py`, `cvat_export/*_ann2.xml` |
-| P3 Đỗ Quang Tùng (A3) | `docs/iaa_report.md`, `code/read_cvat.py`, `code/iaa.py`, `cvat_export/*_ann3.xml` |
+| P2 Trần Như Thái (A2) | `docs/prelabel_report.md`, `code/count_prelabel.py`, `cvat_export/*_P2.xml` |
+| P3 Đỗ Quang Tùng (A3) | `docs/iaa_report.md`, `code/read_cvat.py`, `code/iaa.py`, `cvat_export/*_P3.xml` |
 | P4 Nguyễn Quang Tùng (Reviewer) | `qc/qc2_sheet.csv`, `qc/decision.md`, `code/check_track.py`, `cvat_export/*_gold.xml` |
 | P5 Đặng Thu Hương (Guideline owner) | `docs/guideline_v0.md`, `docs/guideline_v1.md`, `docs/changelog.md`, `qc/edge_cases.csv`, `qc/change_requests.csv`, `CONTRIBUTING.md` |
 | Cả nhóm | `README.md`, `docs/present.md` |
 
-`cvat_export/*_ann1.xml` thuộc P1 (kiêm annotator A1).
+`cvat_export/*_P1.xml` thuộc P1 (kiêm annotator A1).
 Ở Task 6 cả nhóm đổi vai, nhưng **quyền sửa file vẫn giữ nguyên theo bảng trên** để tránh xung đột.
 
 ## 2. Git
@@ -48,12 +48,12 @@ Loại commit: `data` (frame, nguồn), `docs` (guideline, báo cáo), `qc` (phi
 | Thư mục frame | `frames/cNN/` | `frames/c01/` |
 | Frame | `cNN_III.jpg` (III = 001…020) | `c01_007.jpg` |
 | Contact sheet | `contact_sheet_cNN.jpg` | `frames/c01/contact_sheet_c01.jpg` |
-| Export CVAT | `cNN_<nguoigan>.xml` | `c01_ann1.xml` |
+| Export CVAT | `cNN_PK.xml` | `c01_P1.xml` |
 | Team-gold | `cNN_gold.xml` | `c01_gold.xml` |
-| Export Round 1 của overlap clip | thêm hậu tố `_v0` | `c01_ann1_v0.xml` |
-| Task CVAT | `cNN` hoặc `cNN_annK` | `c02_ann3` |
+| Export Round 1 của overlap clip | thêm hậu tố `_v0` | `c01_P1_v0.xml` |
+| Task CVAT | `cNN` hoặc `cNN_PK` | `c02_P3` |
 
-`ann1` = P1, `ann2` = P2, `ann3` = P3. Giữ số 0 đứng trước (`c01`, không phải `c1`), nếu không CVAT xếp sai thứ tự frame và vi phạm QCD-27.
+`P1`…`P5` theo bảng vai ở §1. Giữ số 0 đứng trước (`c01`, không phải `c1`), nếu không CVAT xếp sai thứ tự frame và vi phạm QCD-27.
 
 ## 4. Export CVAT
 
