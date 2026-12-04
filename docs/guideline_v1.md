@@ -22,6 +22,8 @@ Nhật ký thay đổi: `docs/changelog.md`. Label config giữ nguyên `code/cv
 
 **[CR-6-04]** Không gán `traffic_sign` cho bảng thông báo công trình, bảng quảng cáo, bảng hiệu cửa hàng, biển chỉ đường của tư nhân. Chỉ gán biển thuộc QCVN 41 (có viền và hình dạng chuẩn).
 
+**[CR-6-08]** Không gán `traffic_sign` và `traffic_light` khi **chiều rộng box < 20 px** — không đọc được hình vẽ để xác định `sign_group`. Ghi một dòng vào `qc/edge_cases.csv` loại C. Rộng ≥ 20 px nhưng không đọc được nhóm biển thì vẫn gán, đặt `sign_group = unclear`.
+
 ---
 
 ## 2. Quy tắc cho video
