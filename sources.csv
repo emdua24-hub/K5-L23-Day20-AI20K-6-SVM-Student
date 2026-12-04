@@ -1,0 +1,11 @@
+clip_id,video_file,source_type,url_or_owner,licence_or_consent,recorded_date,location,start_time,scene,conditions,overlap,note
+c01,v01.mp4,,,,,,00:00:00,,,yes,
+c02,v02.mp4,,,,,,00:00:00,,,yes,
+c03,v03.mp4,,,,,,00:00:00,,,,
+c04,v04.mp4,,,,,,00:00:00,,,,
+c05,v05.mp4,,,,,,00:00:00,,,,
+c06,v06.mp4,,,,,,00:00:00,,,,
+c07,v07.mp4,,,,,,00:00:00,,,,
+c08,v08.mp4,,,,,,00:00:00,,,,
+c09,v09.mp4,,,,,,00:00:00,,,,
+c10,v10.mp4,,,,,,00:00:00,,,,
