@@ -1,0 +1,1285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>2813279</id>
+      <name>c05</name>
+      <size>20</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-04 13:47:17.239022+00:00</created>
+      <updated>2026-12-04 14:32:25.064434+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>4793609</id>
+          <start>0</start>
+          <stop>19</stop>
+          <url>https://app.cvat.ai/api/tasks/2813279/dataset/export/api/jobs/4798264</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>bronze</username>
+        <email>sonhuongthai@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#33ddff</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>line_type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>solid</default_value>
+              <values>solid
+dashed
+double
+unclear</values>
+            </attribute>
+            <attribute>
+              <name>line_color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow
+unclear</values>
+            </attribute>
+            <attribute>
+              <name>occluded_by_vehicle</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>drivable</name>
+          <color>#32b35b</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>surface</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>asphalt</default_value>
+              <values>asphalt
+concrete
+dirt
+unclear</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#ff6037</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unclear</default_value>
+              <values>red
+yellow
+green
+off
+unclear</values>
+            </attribute>
+            <attribute>
+              <name>direction</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>straight</default_value>
+              <values>straight
+left
+right
+pedestrian
+unclear</values>
+            </attribute>
+            <attribute>
+              <name>occluded_by_vehicle</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#fac800</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>sign_group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>unclear</default_value>
+              <values>cam
+nguy_hiem
+hieu_lenh
+chi_dan
+phu
+unclear</values>
+            </attribute>
+            <attribute>
+              <name>occluded_by_vehicle</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>stop_line</name>
+          <color>#c83538</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>occluded_by_vehicle</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-12-04 14:44:29.298169+00:00</dumped>
+  </meta>
+  <image id="0" name="c05_001.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="927.58" ytl="340.61" xbr="947.57" ybr="399.94" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="786.51" ytl="394.26" xbr="794.72" ybr="404.71" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">unclear</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="529.28" ytl="390.33" xbr="548.23" ybr="410.96" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1219.34" ytl="326.68" xbr="1269.41" ybr="365.53" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1221.07" ytl="368.98" xbr="1276.32" ybr="404.37" z_order="0">
+      <attribute name="sign_group">hieu_lenh</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="968.12" ytl="378.48" xbr="993.15" ybr="404.37" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="215.96,720.00;346.10,634.62;451.42,566.42;536.03,574.19;657.76,569.87;721.64,571.60;734.59,550.88;815.74,542.25;857.18,545.70;888.26,578.50;924.52,579.37;944.37,562.96;942.65,536.20;987.54,530.16;1033.30,520.66;1092.86,518.07;1196.46,537.93;1280.00,549.12;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="1280.00,544.80;1185.70,528.50;1044.68,506.86;1005.13,500.14" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <box label="traffic_light" source="manual" occluded="0" xtl="511.00" ytl="375.43" xbr="521.95" ybr="405.10" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="509.70" ytl="358.00" xbr="521.31" ybr="369.63" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="194.48,720.00;325.74,637.09;447.61,557.18;507.54,515.23" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+  </image>
+  <image id="1" name="c05_002.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="230.97,720.00;425.53,584.55;488.55,576.78;597.32,578.50;723.37,567.28;741.50,537.93;834.73,536.20;917.61,579.37;955.60,562.96;953.87,532.75;1009.12,524.98;1051.42,520.66;1237.90,547.42;1280.00,553.27;1280.00,720.00;265.07,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="1280.00,541.29;1177.49,526.26;1033.48,504.62;1003.64,499.40" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="748.46,529.24;987.45,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="216.46,709.06;509.69,517.30" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1245.30" ytl="320.00" xbr="1280.00" ybr="362.90" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1246.31" ytl="363.90" xbr="1280.00" ybr="403.86" z_order="0">
+      <attribute name="sign_group">hieu_lenh</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="977.61" ytl="377.61" xbr="1004.37" ybr="405.24" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="527.83" ytl="389.70" xbr="545.96" ybr="410.42" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="509.69" ytl="356.21" xbr="518.65" ybr="367.40" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="510.44" ytl="372.63" xbr="522.38" ybr="404.71" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="937.23" ytl="362.18" xbr="956.63" ybr="399.49" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="937.23" ytl="339.05" xbr="949.92" ybr="354.72" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="787.26" ytl="394.26" xbr="796.96" ybr="404.70" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+  </image>
+  <image id="2" name="c05_003.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="230.15,720.00;384.95,611.31;462.65,564.69;536.03,574.19;638.76,580.23;711.28,573.32;734.59,543.11;809.70,536.20;850.27,531.89;896.89,557.78;945.24,571.60;958.19,545.70;952.14,526.71;985.81,522.39;1106.68,556.92;1242.22,598.36;1280.00,620.18;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="507.45" ytl="355.46" xbr="519.39" ybr="367.40" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="507.45" ytl="372.63" xbr="520.14" ybr="406.20" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="946.19" ytl="337.56" xbr="959.62" ybr="352.48" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="947.68" ytl="359.20" xbr="962.60" ybr="399.49" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="789.50" ytl="394.26" xbr="798.45" ybr="403.96" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="526.01" ytl="388.75" xbr="545.87" ybr="412.06" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="987.02" ytl="375.80" xbr="1013.78" ybr="401.70" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="217.21,710.55;508.95,517.30" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="1009.49,720.00;746.22,527.75" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="1000.65,500.14;1109.59,515.06;1228.23,532.97" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+  </image>
+  <image id="3" name="c05_004.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="506.71" ytl="353.97" xbr="517.15" ybr="365.91" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="995.43,498.65;1195.40,528.50" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="746.22,527.00;1017.87,720.00" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="199.20,720.00;507.45,519.54" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="997.99" ytl="373.29" xbr="1024.96" ybr="402.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="524.52" ytl="388.27" xbr="544.50" ybr="409.25" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="229.44,720.00;440.20,575.05;552.43,579.37;698.33,575.05;728.55,559.51;747.54,548.29;815.74,551.74;864.09,546.56;938.33,569.01;956.46,544.83;965.96,530.16;1018.62,526.71;1145.53,569.87;1280.00,622.73;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="791.73" ytl="393.52" xbr="800.69" ybr="402.47" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="954.39" ytl="356.96" xbr="972.30" ybr="398.74" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="951.41" ytl="334.57" xbr="966.33" ybr="350.99" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="505.96" ytl="371.13" xbr="519.39" ybr="403.96" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+  </image>
+  <image id="4" name="c05_005.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="207.00,720.00;505.96,519.54" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <box label="traffic_light" source="manual" occluded="0" xtl="503.72" ytl="351.73" xbr="515.66" ybr="364.42" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="504.47" ytl="369.64" xbr="518.65" ybr="402.47" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="962.60" ytl="333.83" xbr="975.29" ybr="348.75" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="961.11" ytl="355.46" xbr="982.75" ybr="398.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="795.46" ytl="393.52" xbr="801.43" ybr="401.73" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="523.52" ytl="386.28" xbr="544.50" ybr="410.25" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1008.98" ytl="372.29" xbr="1036.94" ybr="401.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="761.14,537.45;1015.97,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="987.97,497.90;1149.14,521.03" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="234.71,720.00;435.89,576.78;627.54,575.91;713.87,569.01;732.00,539.66;781.21,532.75;845.09,527.57;899.48,553.47;936.60,559.51;945.24,541.38;951.28,531.02;1023.80,523.25;1280.00,621.35;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+  </image>
+  <image id="5" name="c05_006.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="972.30" ytl="353.97" xbr="990.21" ybr="396.50" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="968.57" ytl="331.59" xbr="985.73" ybr="347.26" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="501.48" ytl="350.99" xbr="513.42" ybr="363.67" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="502.23" ytl="367.40" xbr="515.66" ybr="403.22" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="983.49,497.90;1115.56,517.30" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="235.69,720.00;444.52,573.32;664.66,575.91;715.60,570.73;729.41,533.61;787.25,527.57;836.46,525.84;879.63,549.15;929.70,555.19;947.83,537.07;986.68,529.30;1280.00,615.38;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="521.52" ytl="385.28" xbr="543.50" ybr="410.25" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="796.96" ytl="393.52" xbr="805.91" ybr="402.47" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="217.95,718.76;505.22,521.03" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="758.16,534.46;1020.64,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1018.96" ytl="371.29" xbr="1047.93" ybr="400.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+  </image>
+  <image id="6" name="c05_007.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="217.95,718.76;499.99,527.00" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="746.22,524.76;1014.08,712.79;1024.66,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="990.21,498.65;1081.98,512.83" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="241.41,720.00;437.61,576.78;599.05,580.23;710.42,575.05;728.55,545.70;731.14,531.89;819.19,520.66;872.72,545.70;923.66,548.29;942.65,537.07;991.86,525.84;1112.72,564.69;1280.00,619.39;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1031.00" ytl="369.30" xbr="1059.92" ybr="399.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="518.53" ytl="384.28" xbr="541.50" ybr="409.25" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">true</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="799.20" ytl="392.03" xbr="808.15" ybr="402.47" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="983.49" ytl="352.48" xbr="1000.65" ybr="394.26" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="977.52" ytl="325.62" xbr="995.43" ybr="345.02" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="499.20" ytl="366.66" xbr="514.17" ybr="402.47" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="499.99" ytl="349.50" xbr="513.42" ybr="361.43" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+  </image>
+  <image id="7" name="c05_008.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="236.54,720.00;443.66,574.19;625.81,584.55;721.64,569.01;729.41,531.89;731.14,523.25;814.88,520.66;840.78,519.80;864.95,539.66;908.12,548.29;920.20,534.48;963.37,526.71;1280.00,621.78;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1042.94" ytl="368.30" xbr="1070.91" ybr="397.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="517.53" ytl="384.28" xbr="538.51" ybr="408.25" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">true</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="802.18" ytl="392.77" xbr="809.64" ybr="400.98" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="993.19" ytl="351.73" xbr="1010.35" ybr="396.50" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="989.46" ytl="327.86" xbr="1002.89" ybr="340.54" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="497.75" ytl="365.16" xbr="514.17" ybr="402.47" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="498.50" ytl="345.77" xbr="510.51" ybr="360.69" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="746.97,524.76;999.91,719.51;1000.45,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="219.07,720.00;499.25,529.24" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="984.24,497.90;1050.65,507.60" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+  </image>
+  <image id="8" name="c05_009.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="996.20" ytl="321.89" xbr="1014.08" ybr="339.05" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="496.26" ytl="365.16" xbr="509.69" ybr="400.23" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="496.26" ytl="345.02" xbr="509.69" ybr="358.45" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="224.50,720.00;493.28,532.23" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="741.70,518.80;876.79,609.82;1008.75,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="240.20,720.00;443.66,578.50;633.58,578.50;725.09,571.60;728.55,531.89;734.59,522.39;811.42,513.76;859.77,536.20;901.21,541.38;922.79,529.30;984.95,527.57;1280.00,624.55;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1055.92" ytl="365.30" xbr="1087.89" ybr="398.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="514.53" ytl="381.28" xbr="537.51" ybr="408.25" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">true</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="803.67" ytl="393.52" xbr="811.13" ybr="401.73" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1002.15" ytl="348.00" xbr="1020.05" ybr="392.77" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+  </image>
+  <image id="9" name="c05_010.jpg" width="1280" height="720">
+    <box label="traffic_sign" source="manual" occluded="0" xtl="513.53" ytl="380.28" xbr="540.50" ybr="407.25" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">true</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="805.91" ytl="392.03" xbr="814.12" ybr="400.98" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1011.10" ytl="346.51" xbr="1030.50" ybr="390.53" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="243.15,720.00;428.12,588.00;572.29,582.82;694.88,581.96;725.96,570.73;725.96,525.84;799.34,518.07;832.14,519.80;883.94,536.20;896.89,520.66;951.28,523.25;997.04,518.94;1051.42,543.11;1280.00,632.93;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1067.91" ytl="362.30" xbr="1099.87" ybr="395.27" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1008.86" ytl="320.40" xbr="1023.78" ybr="335.32" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="494.02" ytl="361.43" xbr="508.95" ybr="399.49" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="492.53" ytl="342.78" xbr="505.96" ybr="357.70" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="219.44,719.51;492.53,532.23" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="744.73,521.03;899.18,626.24;1044.08,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+  </image>
+  <image id="10" name="c05_011.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="491.04" ytl="360.69" xbr="505.22" ybr="396.50" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="222.57,720.00;489.55,532.97" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="745.47,519.54;1035.27,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="243.05,720.00;435.89,583.68;604.23,584.55;719.05,577.64;729.41,544.83;727.68,525.84;801.07,511.17;839.91,530.16;877.90,530.16;892.58,518.94;964.23,518.94;1093.73,567.28;1280.00,613.67;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="490.29" ytl="340.54" xbr="505.22" ybr="354.72" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1018.56" ytl="316.67" xbr="1036.47" ybr="335.32" z_order="0">
+      <attribute name="color">unclear</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1023.04" ytl="342.03" xbr="1041.69" ybr="389.79" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="807.40" ytl="380.83" xbr="817.10" ybr="400.23" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="511.54" ytl="378.29" xbr="535.51" ybr="406.25" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">true</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1081.89" ytl="361.30" xbr="1116.85" ybr="392.27" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1065.91" ytl="375.29" xbr="1087.89" ybr="404.26" z_order="0">
+      <attribute name="sign_group">hieu_lenh</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+  </image>
+  <image id="11" name="c05_012.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="241.24,720.00;433.30,581.96;557.61,588.00;654.30,583.68;719.91,578.50;729.41,545.70;720.78,519.80;750.99,518.07;800.20,511.17;834.73,527.57;869.27,528.43;899.48,520.66;949.55,519.80;1016.03,542.25;1280.00,616.03;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1075.90" ytl="373.29" xbr="1102.87" ybr="400.26" z_order="0">
+      <attribute name="sign_group">hieu_lenh</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1095.88" ytl="358.31" xbr="1128.84" ybr="390.27" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="510.54" ytl="378.29" xbr="535.51" ybr="404.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">true</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="809.64" ytl="391.28" xbr="817.10" ybr="400.23" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="808.15" ytl="404.70" xbr="818.60" ybr="424.86" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1030.50" ytl="339.80" xbr="1053.63" ybr="387.55" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1028.30" ytl="312.93" xbr="1045.42" ybr="332.30" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="488.05" ytl="359.94" xbr="505.22" ybr="396.50" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="488.05" ytl="339.05" xbr="502.98" ybr="353.97" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="225.13,720.00;486.56,536.70" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="740.25,518.05;1045.64,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+  </image>
+  <image id="12" name="c05_013.jpg" width="1280" height="720">
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1089.88" ytl="371.29" xbr="1116.85" ybr="401.26" z_order="0">
+      <attribute name="sign_group">hieu_lenh</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="246.96,720.00;438.48,583.68;641.35,589.73;724.23,577.64;726.82,531.02;728.55,513.76;798.48,506.85;835.60,531.02;868.40,526.71;923.66,518.94;982.36,527.57;1064.37,561.24;1280.00,610.69;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="735.03,515.06;1047.90,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="223.46,720.00;485.07,538.94" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1040.20" ytl="310.70" xbr="1055.87" ybr="327.86" z_order="0">
+      <attribute name="color">unclear</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="484.32" ytl="336.81" xbr="499.99" ybr="350.99" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="485.07" ytl="357.70" xbr="502.98" ybr="397.25" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1042.44" ytl="337.56" xbr="1065.64" ybr="387.55" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="811.88" ytl="389.79" xbr="820.09" ybr="400.23" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="811.13" ytl="404.71" xbr="820.09" ybr="424.11" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="506.54" ytl="375.29" xbr="534.51" ybr="405.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">true</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1111.86" ytl="357.31" xbr="1143.82" ybr="390.27" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+  </image>
+  <image id="13" name="c05_014.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="1049.90" ytl="308.46" xbr="1069.37" ybr="326.37" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1103.87" ytl="368.30" xbr="1133.83" ybr="399.26" z_order="0">
+      <attribute name="sign_group">hieu_lenh</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1127.84" ytl="353.31" xbr="1161.80" ybr="388.27" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="247.34,720.00;448.83,572.46;503.22,596.63;605.96,588.00;694.01,585.41;727.68,577.64;728.55,524.98;738.04,513.76;787.25,510.30;820.06,524.12;853.73,524.98;897.76,522.39;953.87,524.98;1009.12,539.66;1280.00,621.34;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="723.09,506.86;1046.43,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="222.40,719.30;478.35,544.16" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="503.54" ytl="375.29" xbr="530.51" ybr="405.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">true</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1054.38" ytl="336.07" xbr="1078.25" ybr="387.55" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="482.83" ytl="352.48" xbr="499.25" ybr="396.50" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="811.88" ytl="406.20" xbr="822.33" ybr="424.86" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="814.12" ytl="390.53" xbr="823.07" ybr="400.23" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="483.58" ytl="336.07" xbr="495.59" ybr="348.75" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+  </image>
+  <image id="14" name="c05_015.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="478.35" ytl="333.83" xbr="494.02" ybr="348.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1118.85" ytl="368.30" xbr="1150.82" ybr="398.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="479.10" ytl="355.46" xbr="499.25" ybr="398.74" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1143.82" ytl="350.32" xbr="1179.78" ybr="385.28" z_order="0">
+      <attribute name="sign_group">hieu_lenh</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1062.66" ytl="303.98" xbr="1081.98" ybr="321.89" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1066.31" ytl="333.08" xbr="1090.19" ybr="386.80" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="817.10" ytl="390.53" xbr="825.31" ybr="400.98" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="814.86" ytl="405.46" xbr="824.56" ybr="422.62" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="458.95" ytl="418.89" xbr="467.91" ybr="430.83" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="722.70,507.14;1045.69,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="221.71,720.00;480.97,541.10" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="501.55" ytl="373.29" xbr="529.52" ybr="402.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">true</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="238.92,720.00;422.07,591.45;572.29,593.18;695.74,587.14;729.41,580.23;727.68,517.21;765.67,513.76;803.66,512.89;843.37,531.89;878.76,524.98;955.60,525.84;1011.71,536.20;1087.68,572.46;1280.00,631.75;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+  </image>
+  <image id="15" name="c05_016.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="218.67,720.00;477.97,548.09" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="230.60,720.00;435.89,584.55;546.39,598.36;645.67,593.18;716.46,585.41;728.55,558.65;725.96,512.89;782.07,506.85;834.73,524.12;883.08,521.53;951.28,522.39;1073.01,566.42;1280.00,622.73;1280.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="726.69,510.14;1047.66,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <box label="traffic_light" source="manual" occluded="0" xtl="476.12" ytl="353.23" xbr="494.02" ybr="394.26" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="476.86" ytl="331.59" xbr="492.53" ybr="345.02" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="819.34" ytl="390.53" xbr="826.80" ybr="398.74" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="818.60" ytl="403.22" xbr="826.80" ybr="424.90" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1073.03" ytl="298.76" xbr="1096.23" ybr="318.90" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1080.49" ytl="327.86" xbr="1105.93" ybr="384.56" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="458.21" ytl="421.87" xbr="465.67" ybr="430.08" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="497.55" ytl="370.29" xbr="525.52" ybr="401.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">true</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1161.80" ytl="348.32" xbr="1199.80" ybr="385.28" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1134.83" ytl="364.30" xbr="1167.80" ybr="397.26" z_order="0">
+      <attribute name="sign_group">hieu_lenh</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+  </image>
+  <image id="16" name="c05_017.jpg" width="1280" height="720">
+    <polyline label="stop_line" source="manual" occluded="0" points="721.70,511.14;797.61,510.14" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="247.25,720.00;432.43,587.14;535.17,596.63;665.53,591.45;720.78,586.27;726.82,553.47;723.37,518.94;801.07,516.35;842.50,521.53;902.94,524.12;993.58,532.75;1039.34,556.92;1211.14,606.13;1223.71,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <box label="traffic_light" source="manual" occluded="0" xtl="455.22" ytl="421.87" xbr="463.43" ybr="430.08" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1087.20" ytl="293.54" xbr="1111.08" ybr="316.67" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="820.83" ytl="389.79" xbr="829.04" ybr="399.49" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="820.09" ytl="401.73" xbr="830.53" ybr="424.86" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1095.41" ytl="327.86" xbr="1116.83" ybr="378.97" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="495.55" ytl="370.29" xbr="523.52" ybr="401.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1181.78" ytl="344.32" xbr="1221.74" ybr="384.28" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1152.81" ytl="359.31" xbr="1185.78" ybr="393.27" z_order="0">
+      <attribute name="sign_group">hieu_lenh</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="473.13" ytl="350.24" xbr="489.55" ybr="395.01" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="472.40" ytl="328.60" xbr="489.55" ybr="345.76" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="223.99,720.00;474.98,549.09" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="729.69,512.13;1055.79,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+  </image>
+  <image id="17" name="c05_018.jpg" width="1280" height="720">
+    <box label="traffic_light" source="manual" occluded="0" xtl="468.86" ytl="349.38" xbr="488.72" ybr="392.63" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="471.45" ytl="324.35" xbr="483.45" ybr="341.70" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="stop_line" source="manual" occluded="0" points="719.70,515.13;800.20,511.60;853.00,512.40" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="230.40,720.00;481.97,544.10" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="737.68,518.13;1060.09,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="249.58,720.00;435.89,588.00;543.80,599.22;624.09,588.86;701.78,589.73;722.50,579.37;728.55,528.43;728.55,519.80;806.25,516.35;853.73,519.80;953.87,528.43;1010.85,545.70;1082.50,621.70;1117.90,671.80;1153.30,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1170.79" ytl="358.31" xbr="1206.75" ybr="388.27" z_order="0">
+      <attribute name="sign_group">hieu_lenh</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="455.05" ytl="421.04" xbr="461.09" ybr="429.76" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1107.71" ytl="321.93" xbr="1137.07" ybr="379.77" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1105.12" ytl="291.71" xbr="1124.12" ybr="310.71" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="822.82" ytl="390.99" xbr="834.04" ybr="400.49" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="821.96" ytl="405.67" xbr="832.32" ybr="422.94" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="492.56" ytl="368.30" xbr="519.53" ybr="400.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1202.76" ytl="339.33" xbr="1243.71" ybr="381.28" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+  </image>
+  <image id="18" name="c05_019.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="742.67,520.13;1048.76,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <box label="traffic_light" source="manual" occluded="0" xtl="468.00" ytl="322.79" xbr="481.81" ybr="339.19" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="467.14" ytl="346.10" xbr="484.40" ybr="390.99" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="825.74" ytl="403.65" xbr="835.77" ybr="424.83" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="826.30" ytl="390.84" xbr="835.77" ybr="399.20" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1122.85" ytl="318.35" xbr="1151.81" ybr="378.29" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1120.85" ytl="286.39" xbr="1139.83" ybr="305.37" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="489.56" ytl="368.30" xbr="518.53" ybr="397.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1226.70" ytl="335.33" xbr="1267.68" ybr="377.29" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1189.77" ytl="355.31" xbr="1230.73" ybr="388.27" z_order="0">
+      <attribute name="sign_group">hieu_lenh</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="249.92,720.00;435.89,588.00;510.13,595.77;599.91,592.32;694.01,589.73;719.05,580.23;725.96,531.02;724.23,520.66;852.00,518.94;934.88,525.84;1005.67,545.70;1071.28,601.81;1094.59,670.01;1113.82,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polyline label="stop_line" source="manual" occluded="0" points="718.28,517.13;861.52,514.90" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="230.79,720.00;475.98,552.09" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+  </image>
+  <image id="19" name="c05_020.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="253.87,720.00;436.75,589.73;522.22,594.04;655.17,587.14;718.19,581.96;728.55,550.01;727.68,531.02;753.58,521.53;874.45,521.53;953.01,521.53;1009.12,549.15;1047.11,623.40;1077.61,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1210.86" ytl="352.85" xbr="1252.47" ybr="386.36" z_order="0">
+      <attribute name="sign_group">hieu_lenh</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1250.70" ytl="331.34" xbr="1280.00" ybr="377.59" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="485.56" ytl="364.30" xbr="515.53" ybr="397.26" z_order="0">
+      <attribute name="sign_group">cam</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="828.18" ytl="384.28" xbr="839.17" ybr="398.26" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="826.18" ytl="403.26" xbr="837.17" ybr="423.23" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1142.82" ytl="314.36" xbr="1169.79" ybr="374.29" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="1134.83" ytl="283.39" xbr="1155.81" ybr="303.37" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <polyline label="stop_line" source="manual" occluded="0" points="718.50,519.60;998.40,516.10" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="751.67,524.12;1067.19,720.00" z_order="0">
+      <attribute name="line_type">dashed</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="223.26,719.90;476.97,551.09" z_order="0">
+      <attribute name="line_type">solid</attribute>
+      <attribute name="line_color">white</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </polyline>
+    <box label="traffic_light" source="manual" occluded="0" xtl="462.59" ytl="342.33" xbr="481.57" ybr="390.27" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+    <box label="traffic_light" source="manual" occluded="0" xtl="464.59" ytl="320.35" xbr="478.57" ybr="336.33" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="direction">straight</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+    </box>
+  </image>
+</annotations>
