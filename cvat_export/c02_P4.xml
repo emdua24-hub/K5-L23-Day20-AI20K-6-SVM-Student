@@ -1,0 +1,408 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>39</id>
+      <name>c02_P4</name>
+      <size>20</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker />
+      <created>2026-12-04 07:23:15.997060+00:00</created>
+      <updated>2026-12-04 10:22:14.548032+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter />
+      <segments>
+        <segment>
+          <id>36</id>
+          <start>0</start>
+          <stop>19</stop>
+          <url>http://185.193.66.24:9080/api/tasks/39/dataset/export/api/jobs/36</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>admin</username>
+        <email>admin@example.com</email>
+      </owner>
+      <assignee />
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#33ddff</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>line_type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>solid</default_value>
+              <values>solid
+dashed
+double
+unclear</values>
+            </attribute>
+            <attribute>
+              <name>line_color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow
+unclear</values>
+            </attribute>
+            <attribute>
+              <name>occluded_by_vehicle</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>drivable</name>
+          <color>#32b35b</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>surface</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>asphalt</default_value>
+              <values>asphalt
+concrete
+dirt
+unclear</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#ff6037</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unclear</default_value>
+              <values>red
+yellow
+green
+off
+unclear</values>
+            </attribute>
+            <attribute>
+              <name>direction</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>straight</default_value>
+              <values>straight
+left
+right
+pedestrian
+unclear</values>
+            </attribute>
+            <attribute>
+              <name>occluded_by_vehicle</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#fac800</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>sign_group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>unclear</default_value>
+              <values>cam
+nguy_hiem
+hieu_lenh
+chi_dan
+phu
+unclear</values>
+            </attribute>
+            <attribute>
+              <name>occluded_by_vehicle</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>stop_line</name>
+          <color>#c83538</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>occluded_by_vehicle</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-12-04 10:22:38.819387+00:00</dumped>
+  </meta>
+  <track id="0" label="traffic_light" source="manual">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="714.73" ytl="372.85" xbr="728.13" ybr="404.75" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="1" keyframe="0" outside="0" occluded="0" xtl="715.04" ytl="372.72" xbr="728.18" ybr="404.89" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="2" keyframe="0" outside="0" occluded="0" xtl="715.34" ytl="372.58" xbr="728.23" ybr="405.02" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="3" keyframe="0" outside="0" occluded="0" xtl="715.65" ytl="372.45" xbr="728.28" ybr="405.16" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="4" keyframe="0" outside="0" occluded="0" xtl="715.96" ytl="372.31" xbr="728.33" ybr="405.29" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="5" keyframe="0" outside="0" occluded="0" xtl="716.26" ytl="372.17" xbr="728.38" ybr="405.43" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="6" keyframe="0" outside="0" occluded="0" xtl="716.57" ytl="372.04" xbr="728.43" ybr="405.56" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="7" keyframe="1" outside="0" occluded="0" xtl="716.88" ytl="371.90" xbr="728.48" ybr="405.70" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="8" keyframe="0" outside="0" occluded="0" xtl="716.98" ytl="372.13" xbr="728.68" ybr="407.13" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="9" keyframe="0" outside="0" occluded="0" xtl="717.09" ytl="372.37" xbr="728.89" ybr="408.57" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="717.20" ytl="372.60" xbr="729.10" ybr="410.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="11" keyframe="0" outside="0" occluded="0" xtl="717.20" ytl="372.60" xbr="729.10" ybr="410.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="12" keyframe="0" outside="0" occluded="0" xtl="717.20" ytl="372.60" xbr="729.10" ybr="410.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="13" keyframe="0" outside="0" occluded="0" xtl="717.20" ytl="372.60" xbr="729.10" ybr="410.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="14" keyframe="0" outside="0" occluded="0" xtl="717.20" ytl="372.60" xbr="729.10" ybr="410.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="15" keyframe="0" outside="0" occluded="0" xtl="717.20" ytl="372.60" xbr="729.10" ybr="410.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="16" keyframe="0" outside="0" occluded="0" xtl="717.20" ytl="372.60" xbr="729.10" ybr="410.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="17" keyframe="0" outside="0" occluded="0" xtl="717.20" ytl="372.60" xbr="729.10" ybr="410.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="18" keyframe="0" outside="0" occluded="0" xtl="717.20" ytl="372.60" xbr="729.10" ybr="410.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+    <box frame="19" keyframe="0" outside="0" occluded="0" xtl="717.20" ytl="372.60" xbr="729.10" ybr="410.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="direction">straight</attribute>
+    </box>
+  </track>
+  <track id="1" label="traffic_sign" source="file">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="1" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="2" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="3" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="4" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="5" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="6" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="8" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="9" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="10" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="11" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="12" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="13" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="14" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="15" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="16" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="17" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="18" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="19" keyframe="0" outside="0" occluded="0" xtl="736.00" ytl="385.00" xbr="761.00" ybr="412.00" z_order="0">
+      <attribute name="occluded_by_vehicle">false</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+  </track>
+  <track id="2" label="drivable" source="manual">
+    <polygon frame="0" keyframe="1" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="1" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="2" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="3" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="4" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="5" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="6" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="7" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="8" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="9" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="10" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="11" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="12" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="13" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="14" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="15" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="16" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="17" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="18" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+    <polygon frame="19" keyframe="0" outside="0" occluded="0" points="62.00,720.00;135.10,662.90;745.40,669.70;744.90,645.50;747.50,610.50;764.10,602.40;782.30,602.00;801.20,603.00;817.20,611.10;827.00,626.20;847.70,636.20;860.10,636.10;872.60,634.50;886.30,631.40;902.40,639.60;916.10,645.60;932.90,655.20;942.20,660.30;949.70,663.40;955.50,664.90;957.40,664.60;959.90,662.00;965.10,658.90;976.30,653.70;976.60,646.50;979.60,639.00;993.30,632.40;1011.40,628.40;1042.90,640.50;1079.00,658.00;1089.50,665.10;1154.50,688.80;1220.60,718.40;1102.00,720.00;1054.20,719.30;1000.10,720.00;917.80,719.90;882.60,720.00;851.60,720.00;767.00,720.00" z_order="0">
+      <attribute name="surface">asphalt</attribute>
+    </polygon>
+  </track>
+</annotations>
