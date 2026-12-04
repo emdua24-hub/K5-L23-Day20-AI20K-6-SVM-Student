@@ -6,14 +6,19 @@ Dữ liệu: 10 clip × 20 frame = 200 frame, 5 fps, rộng 1280 px · overlap c
 Model: … · giữ …% / sửa …% / xoá …%
 
 ## 2 — Quy trình & phân vai
-Round 1: … · Round 2 (đổi vai): …
+7 bước: thu thập → guideline v0 → pre-label → gán độc lập → đo đồng thuận → xử lý bất đồng + v1 → kiểm tra + quyết định
+Round 1: P1 Data lead kiêm A1 (c01, c02 overlap + c03, c04) · P2 A2 (c01, c02 + c05, c06) · P3 A3 (c01, c02 + c07, c08) · P4 Reviewer (c09 + kiểm chéo) · P5 Guideline owner (c10 + guideline/edge case/form)
+Round 2 (Task 6, đổi vai): P1 → Reviewer · P2 → Guideline owner · P3 giữ annotator · P4 → annotator, chốt team-gold · P5 → Reviewer, chạy Phiếu QC 2
+Quy mô: 14 task CVAT (8 clip riêng + 2 overlap × 3 người) · 200 frame · 22 file export · overlap clip ngồi tách nhau, không trao đổi đến Task 5
+Quy ước chung: `code/cvat_labels.json` import qua tab Raw cho **mọi** task — khác label config là không đo được đồng thuận
 
 ## 3 — Đồng thuận v0 → v1
 F1 … → … · kappa … → … · ID switch … → … · flicker … → …
 
 ## 4 — 2 edge case + form
-1. … → CR-…-01 → Approve/Reject/Need info
-2. … → CR-…-02 → …
+1. **`drivable` ở `c02`: F1 = 0.000** — P1 cắt lõm quanh taxi/xe máy, P3 vẽ khác → IoU TB `P1–P3` = 0.464, dưới ngưỡng 0.5 ở **cả 20 frame** nên không cặp nào khớp. Loại B (quy tắc thiếu, không phải gán sai). → `CR-6-02` (cắt lõm quanh xe, mặt đường chia mảng thì mỗi mảng 1 track) + `CR-6-07` (biên nằm trên vạch biên, bằng chứng `c10` f0–19: lề rộng 60–90 px, đo chân tường nhảy > 10 px/frame) → chờ coach
+2. **`occluded_by_vehicle`: kappa = 0.000** (`lane`, N = 93) và **0.035** (`stop_line`, N = 24) — 3 người không cùng ngưỡng đánh "bị che"; `c01` f0–9 vạch bị xe buýt che, f9–17 stop_line bị xe máy đè. Loại B. → `CR-6-01` (vẽ xuyên qua vật che, giữ liền 1 track, che > 5 frame thì đóng track) → chờ coach
+Tổng: 11 edge case · 7 form `CR-6-01`…`CR-6-07` · 0 form bị Reject
 
 ## 5 — Quyết định + bài học
 Release / Hold / Rework — … · Bài học: …

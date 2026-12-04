@@ -19,7 +19,7 @@ Label config dùng chung cho mọi task CVAT: `code/cvat_labels.json` (import qu
 **Không gán**: xe máy, ô tô, xe tải, xe buýt, người đi bộ, người đi xe đạp, `road_curb`, `crosswalk`, `road_arrow`, `road_text`.
 Khi xe hoặc người che một phần tử đường, **không** gán cái che, chỉ đánh `occluded_by_vehicle = true` trên phần tử bị che.
 
-Sau Task 0, P1 điền số clip thực tế vào cột "Vì sao chọn" (ví dụ "4/10 clip là hẻm không vạch").
+Số clip thực tế sau Task 0: đèn 5 (c01, c02, c06, c07, c08) · vạch rõ 4 (c05, c07, c09, c10) · nhiều biển 3 (c05, c08, c09) · hẻm không vạch 2 (c03, c04). Điều kiện: 8 ngày, 2 đêm (c02, c06).
 
 ---
 

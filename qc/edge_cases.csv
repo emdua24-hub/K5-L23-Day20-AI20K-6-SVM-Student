@@ -1,11 +1,11 @@
 clip_id,frame,description,P1_label,P2_label,P3_label,type_A_B_C_D,cr_id
-c01,f0-9,lane trang lien bi xe buyt che mot phan,"1 track, ve xuyen qua xe, occluded_by_vehicle=true",,,B,CR-6-01
-c01,f9-17,stop_line bi xe may de len; f9-10 dau trai lan nhe vao o to,"ve xuyen qua xe may, occluded=true, giu lien 1 track",,,B,CR-6-01
-c01,f11-18,"vet trang ben phai, khong chac la vach son hay bong xe buyt",1 track lane,,,C,CR-6-05
-c02,f0-19,1 den tin hieu va 1 bien cam cua lan nguoc chieu,khong gan (da xoa),,,B,CR-6-03
-c02,f0-19,drivable: cat lom quanh taxi va xe may hay ve lien mat duong duoi xe; IAA drivable F1 = 0,"cat lom quanh xe, khong doan duong duoi xe",,ve khac P1 (chua ro chi tiet),B,CR-6-02
-c04,f0-19,hang coc cam va bang CONG TRINH DANG THI CONG lan ra duong,drivable dung o chan hang coc; bang cong trinh khong gan traffic_sign,,,B,CR-6-04
-c04,f0-19,xe chen nhau lam mat duong lo ra thanh nhieu mang roi,moi mang 1 track drivable (3 track),,,B,CR-6-02
+c01,f0-9,lane trang lien bi xe buyt che mot phan,"1 track, ve xuyen qua xe, occluded_by_vehicle=true",39 track lane / 39 shape (moi frame mot track rieng -> 86 ID switch so voi P1),2 track lane / 40 shape,B,CR-6-01
+c01,f9-17,stop_line bi xe may de len; f9-10 dau trai lan nhe vao o to,"ve xuyen qua xe may, occluded=true, giu lien 1 track",18 track stop_line / 18 shape (moi frame mot track rieng),1 track stop_line / 8 shape (ket thuc som hon P1),B,CR-6-01
+c01,f11-18,"vet trang ben phai, khong chac la vach son hay bong xe buyt",1 track lane,"39 track lane / 39 shape, khong tach rieng vet nay",2 track lane / 40 shape,C,CR-6-05
+c02,f0-19,1 den tin hieu va 1 bien cam cua lan nguoc chieu,khong gan (da xoa),gan: 20 track traffic_light + 20 track traffic_sign (moi frame mot track),gan: 1 track traffic_light (20 shape) + 3 track traffic_sign (60 shape),B,CR-6-03
+c02,f0-19,drivable: cat lom quanh taxi va xe may hay ve lien mat duong duoi xe; IAA drivable F1 = 0,"cat lom quanh xe, khong doan duong duoi xe","11 track drivable / 11 shape, thieu 9 frame",1 track drivable / 20 shape; IoU TB voi P1 = 0.464 < 0.5 nen F1 = 0.000,B,CR-6-02
+c04,f0-19,hang coc cam va bang CONG TRINH DANG THI CONG lan ra duong,drivable dung o chan hang coc; bang cong trinh khong gan traffic_sign,khong gan (c04 la clip rieng cua P1),khong gan (c04 la clip rieng cua P1),B,CR-6-04
+c04,f0-19,xe chen nhau lam mat duong lo ra thanh nhieu mang roi,moi mang 1 track drivable (3 track),khong gan (c04 la clip rieng cua P1),khong gan (c04 la clip rieng cua P1),B,CR-6-02
 -,-,den hoac bien quay lung ve phia camera,de xuat khong gan,,,B,CR-6-03
 -,-,o du hoac mai che che mat den/bien: dung occluded_by_vehicle hay can thuoc tinh khac,chua chot,,,B,CR-6-06
 -,-,"bang quang cao, bang cong trinh nhin giong bien bao",de xuat khong gan,,,B,CR-6-04

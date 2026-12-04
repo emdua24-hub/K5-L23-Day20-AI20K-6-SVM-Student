@@ -10,11 +10,11 @@ Nhật ký thay đổi: `docs/changelog.md`. Label config giữ nguyên `code/cv
 
 | Lớp | Hình vẽ | Thuộc tính bắt buộc | Vì sao chọn |
 |---|---|---|---|
-| `lane` | polyline | `line_type`, `line_color`, `occluded_by_vehicle` | Có ở mọi clip; dễ bất đồng nhất vì xe máy che liên tục |
-| `drivable` | polygon | `surface` | Clip hẻm và vạch mờ gần như không có vạch để gán |
-| `traffic_light` | rectangle | `color`, `direction`, `occluded_by_vehicle` | ≥ 2 clip giao lộ có đèn; `color` dùng đo flicker và kappa |
-| `traffic_sign` | rectangle | `sign_group`, `occluded_by_vehicle` | ≥ 2 clip nhiều biển; chỗ đo "bỏ sót" của pre-label |
-| `stop_line` | polyline | `occluded_by_vehicle` | Đi kèm giao lộ; đo độ lệch polyline ≤ 5 px |
+| `lane` | polyline | `line_type`, `line_color`, `occluded_by_vehicle` | Có ở 10/10 clip; F1 v0 = 0.864, bất đồng chủ yếu khi xe che |
+| `drivable` | polygon | `surface` | 2/10 clip là hẻm không vạch (c03, c04) — lớp duy nhất còn gán được ở đó; F1 v0 = 0.720 |
+| `traffic_light` | rectangle | `color`, `direction`, `occluded_by_vehicle` | 5/10 clip có đèn (c01, c02, c06, c07, c08); F1 v0 = 0.458 — thấp thứ 2 |
+| `traffic_sign` | rectangle | `sign_group`, `occluded_by_vehicle` | 3/10 clip nhiều biển (c05, c08, c09); F1 v0 = 0.333 — thấp nhất |
+| `stop_line` | polyline | `occluded_by_vehicle` | Đi kèm 5 clip giao lộ; độ lệch polyline v0 = 2.44 px (đạt ≤ 5 px) |
 
 **Không gán**: xe máy, ô tô, xe tải, xe buýt, người đi bộ, người đi xe đạp, `road_curb`, `crosswalk`, `road_arrow`, `road_text`.
 
