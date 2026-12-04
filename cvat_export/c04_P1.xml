@@ -10,7 +10,7 @@
       <overlap>0</overlap>
       <bugtracker></bugtracker>
       <created>2026-12-04 07:23:26.351494+00:00</created>
-      <updated>2026-12-04 11:16:07.813819+00:00</updated>
+      <updated>2026-12-04 16:28:25.622894+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>19</stop_frame>
@@ -157,91 +157,9 @@ unclear</values>
         </label>
       </labels>
     </task>
-    <dumped>2026-12-04 11:19:08.076471+00:00</dumped>
+    <dumped>2026-12-04 16:29:15.055094+00:00</dumped>
   </meta>
-  <track id="0" label="traffic_sign" source="manual">
-    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="766.28" ytl="522.00" xbr="791.28" ybr="547.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="1" keyframe="0" outside="0" occluded="0" xtl="767.52" ytl="520.00" xbr="792.52" ybr="545.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="2" keyframe="0" outside="0" occluded="0" xtl="768.76" ytl="518.00" xbr="793.76" ybr="543.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="3" keyframe="1" outside="0" occluded="0" xtl="770.00" ytl="516.00" xbr="795.00" ybr="541.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="4" keyframe="0" outside="0" occluded="0" xtl="772.67" ytl="515.67" xbr="797.67" ybr="540.67" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="5" keyframe="0" outside="0" occluded="0" xtl="775.33" ytl="515.33" xbr="800.33" ybr="540.33" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="778.00" ytl="515.00" xbr="803.00" ybr="540.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="785.33" ytl="515.67" xbr="812.00" ybr="540.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="8" keyframe="0" outside="0" occluded="0" xtl="792.67" ytl="516.33" xbr="821.00" ybr="540.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="800.00" ytl="517.00" xbr="830.00" ybr="540.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="10" keyframe="0" outside="0" occluded="0" xtl="811.33" ytl="515.33" xbr="842.00" ybr="539.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="11" keyframe="0" outside="0" occluded="0" xtl="822.67" ytl="513.67" xbr="854.00" ybr="538.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="834.00" ytl="512.00" xbr="866.00" ybr="537.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="13" keyframe="0" outside="0" occluded="0" xtl="844.33" ytl="512.00" xbr="877.00" ybr="538.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="14" keyframe="0" outside="0" occluded="0" xtl="854.67" ytl="512.00" xbr="888.00" ybr="539.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="865.00" ytl="512.00" xbr="899.00" ybr="540.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="16" keyframe="0" outside="0" occluded="0" xtl="873.50" ytl="511.00" xbr="908.00" ybr="542.50" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="17" keyframe="1" outside="0" occluded="0" xtl="882.00" ytl="510.00" xbr="917.00" ybr="545.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="18" keyframe="0" outside="0" occluded="0" xtl="894.50" ytl="508.50" xbr="932.00" ybr="545.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-    <box frame="19" keyframe="1" outside="0" occluded="0" xtl="907.00" ytl="507.00" xbr="947.00" ybr="545.00" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="sign_group">cam</attribute>
-    </box>
-  </track>
-  <track id="1" label="drivable" source="manual">
+  <track id="0" label="drivable" source="manual">
     <polygon frame="0" keyframe="1" outside="0" occluded="0" points="499.00,694.00;479.00,680.00;478.00,648.00;454.00,654.00;436.00,665.00;424.00,665.00;410.50,667.20;386.60,666.90;376.60,668.30;371.00,674.90;367.70,690.20;373.90,715.30;365.30,718.00;353.70,729.80;501.00,729.00" z_order="0">
       <attribute name="surface">asphalt</attribute>
     </polygon>
@@ -267,7 +185,7 @@ unclear</values>
       <attribute name="surface">asphalt</attribute>
     </polygon>
   </track>
-  <track id="2" label="drivable" source="manual">
+  <track id="1" label="drivable" source="manual">
     <polygon frame="0" keyframe="1" outside="0" occluded="0" points="649.00,592.00;649.00,599.00;656.00,604.00;661.00,617.00;658.00,687.30;647.70,690.50;642.60,699.50;644.80,713.00;646.80,721.80;646.00,729.20;1001.70,730.00;916.50,697.20;888.50,695.80;869.10,695.80;853.20,695.40;834.30,695.00;817.80,691.70;807.80,691.10;794.30,683.90;786.40,676.70;781.40,670.70;775.30,666.40;772.50,657.40;773.80,648.20;774.50,641.30;773.50,635.20;767.50,631.70;760.20,633.00;763.30,640.60;752.80,647.90;739.00,644.70;728.70,639.70;726.10,629.00;725.00,615.00;699.00,615.00;672.00,622.00;665.00,616.00;665.00,592.00" z_order="0">
       <attribute name="surface">asphalt</attribute>
     </polygon>
@@ -329,7 +247,7 @@ unclear</values>
       <attribute name="surface">asphalt</attribute>
     </polygon>
   </track>
-  <track id="3" label="drivable" source="manual">
+  <track id="2" label="drivable" source="manual">
     <polygon frame="0" keyframe="1" outside="0" occluded="0" points="58.60,680.20;94.50,677.00;129.90,674.10;146.80,685.40;149.60,704.80;147.40,730.00;0.30,730.00;0.00,684.80;13.70,683.50" z_order="0">
       <attribute name="surface">asphalt</attribute>
     </polygon>
@@ -390,5 +308,87 @@ unclear</values>
     <polygon frame="19" keyframe="1" outside="0" occluded="0" points="512.70,635.50;512.00,643.30;510.70,651.70;510.30,669.40;496.90,673.00;495.30,679.50;486.90,682.90;476.60,685.00;482.00,710.00;475.00,729.00;624.00,729.00;617.00,707.00;599.00,703.00;599.00,675.00;573.00,676.00;545.00,690.00;532.30,687.00;529.00,642.90;521.70,635.70" z_order="0">
       <attribute name="surface">asphalt</attribute>
     </polygon>
+  </track>
+  <track id="3" label="traffic_sign" source="manual">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="766.28" ytl="522.00" xbr="791.28" ybr="547.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="1" keyframe="0" outside="0" occluded="0" xtl="767.52" ytl="520.00" xbr="792.52" ybr="545.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="2" keyframe="0" outside="0" occluded="0" xtl="768.76" ytl="518.00" xbr="793.76" ybr="543.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="3" keyframe="1" outside="0" occluded="0" xtl="770.00" ytl="516.00" xbr="795.00" ybr="541.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="4" keyframe="0" outside="0" occluded="0" xtl="772.67" ytl="515.67" xbr="797.67" ybr="540.67" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="5" keyframe="0" outside="0" occluded="0" xtl="775.33" ytl="515.33" xbr="800.33" ybr="540.33" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="778.00" ytl="515.00" xbr="803.00" ybr="540.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="785.33" ytl="515.67" xbr="812.00" ybr="540.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="8" keyframe="0" outside="0" occluded="0" xtl="792.67" ytl="516.33" xbr="821.00" ybr="540.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="800.00" ytl="517.00" xbr="830.00" ybr="540.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="10" keyframe="0" outside="0" occluded="0" xtl="811.33" ytl="515.33" xbr="842.00" ybr="539.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="11" keyframe="0" outside="0" occluded="0" xtl="822.67" ytl="513.67" xbr="854.00" ybr="538.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="834.00" ytl="512.00" xbr="866.00" ybr="537.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="13" keyframe="0" outside="0" occluded="0" xtl="844.33" ytl="512.00" xbr="877.00" ybr="538.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="14" keyframe="0" outside="0" occluded="0" xtl="854.67" ytl="512.00" xbr="888.00" ybr="539.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="865.00" ytl="512.00" xbr="899.00" ybr="540.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="16" keyframe="0" outside="0" occluded="0" xtl="873.50" ytl="511.00" xbr="908.00" ybr="542.50" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="17" keyframe="1" outside="0" occluded="0" xtl="882.00" ytl="510.00" xbr="917.00" ybr="545.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="18" keyframe="0" outside="0" occluded="0" xtl="894.50" ytl="508.50" xbr="932.00" ybr="545.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
+    <box frame="19" keyframe="1" outside="0" occluded="0" xtl="907.00" ytl="507.00" xbr="947.00" ybr="545.00" z_order="0">
+      <attribute name="occluded_by_vehicle">true</attribute>
+      <attribute name="sign_group">cam</attribute>
+    </box>
   </track>
 </annotations>
