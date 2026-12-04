@@ -13,6 +13,7 @@ Nguồn bất đồng: IAA v0 trên overlap clip `c01`, `c02` (Task 4) + edge ca
 | 4 | Không gán `traffic_sign` cho bảng công trình, bảng quảng cáo, bảng hiệu, biển tư nhân — chỉ biển QCVN 41. Vật cản thi công không gán lớp riêng; biên `drivable` dừng tại chân vật cản | `traffic_sign`, `drivable` | CR-6-04 | 0–3 | chờ coach |
 | 5 | Vệt trên mặt đường không chắc là vạch sơn (bóng xe, vệt nước, vệt dầu, mảng vá): không gán, ghi loại C. Chỉ gán `lane` khi có dấu hiệu là sơn | `lane` | CR-6-05 | 1 (c01) | chờ coach |
 | 6 | `occluded_by_vehicle = true` cho mọi vật che, không phân biệt xe / ô dù / mái che / cành cây. Không sửa `cvat_labels.json` giữa buổi | cả 4 lớp có thuộc tính này | CR-6-06 | 0–2 | chờ coach |
+| 7 | Biên của `drivable` nằm trên vạch biên đường, không lấy lề giữa vạch và tường bê tông / lan can. Clip không có vạch biên thì giữ quy ước hẻm ở §4.5 | `drivable` | CR-6-07 | 2–4 (c01, c02) | chờ coach |
 
 Ba ca v0 được chốt và chuyển lên §2/§3 của v1: vạch mờ, đèn-biển ngược chiều, vật che không phải xe.
 Năm ca v0 còn lại giữ nguyên ở §4 vì chưa gặp trong 10 clip.

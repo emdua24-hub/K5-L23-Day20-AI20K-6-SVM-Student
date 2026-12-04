@@ -9,3 +9,4 @@ c04,f0-19,xe chen nhau lam mat duong lo ra thanh nhieu mang roi,moi mang 1 track
 -,-,den hoac bien quay lung ve phia camera,de xuat khong gan,,,B,CR-6-03
 -,-,o du hoac mai che che mat den/bien: dung occluded_by_vehicle hay can thuoc tinh khac,chua chot,,,B,CR-6-06
 -,-,"bang quang cao, bang cong trinh nhin giong bien bao",de xuat khong gan,,,B,CR-6-04
+c10,f0-19,"le giua vach bien trai va tuong be tong rong ~60-90 px: co tinh vao drivable khong (P5 gan: bien drivable nam tren vach bien, khong lay le)",,,,B,CR-6-07

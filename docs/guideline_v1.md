@@ -32,6 +32,8 @@ Nhật ký thay đổi: `docs/changelog.md`. Label config giữ nguyên `code/cv
 
    **[CR-6-02]** `drivable` thì **ngược lại**: chỉ vẽ trên phần mặt đường **nhìn thấy**, cắt lõm quanh xe và người, **không đoán** phần đường bị xe che.
 
+   **[CR-6-07]** Biên của `drivable` **nằm trên vạch biên đường** (vạch biên trái và vạch biên phải), không lấy lề giữa vạch và tường bê tông hoặc lan can. Clip không có vạch biên thì lấy đến mép mặt đường cứng xe chạy được (§4.5).
+
    **[CR-6-06]** Dùng `occluded_by_vehicle = true` cho **mọi** trường hợp bị che, không phân biệt vật che là xe, ô dù, mái che hay cành cây. Hiểu tên thuộc tính là "bị che nói chung".
 
 3. **Kết thúc một track khi** phần tử ra khỏi khung hình, bị che quá 5 frame liên tục, hoặc không còn phân biệt được. Đánh `outside = 1` tại frame đầu tiên phần tử không còn.
