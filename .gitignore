@@ -1,10 +1,27 @@
+# Video gốc — để trên Drive của lớp, KHÔNG commit (file lớn, GitHub giới hạn 100 MB/file)
+raw/*.mp4
+raw/*.mov
+raw/*.MP4
+raw/*.MOV
+raw/*.avi
+raw/*.mkv
+
 # Python
 __pycache__/
 *.pyc
 .venv/
 venv/
+.ipynb_checkpoints/
+
+# Môi trường, khoá bí mật
+.env
+*.key
 
 # OS
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Editor
+.idea/
+*.swp

@@ -1,6 +1,8 @@
 # Lab Day 20 — Xưởng nhãn video Road/SVM
 
-Repo chứa **bài nộp** của nhóm. Frame và video gốc để trên Drive của lớp.
+Repo chứa **bài nộp** của nhóm. Video gốc để trên Drive của lớp (`raw/*.mp4` bị `.gitignore` chặn).
+
+Trước khi sửa bất cứ file nào, đọc [CONTRIBUTING.md](CONTRIBUTING.md): ai sửa file nào, quy ước tên file, cách export CVAT.
 
 ## 9 mục bài nộp (theo §7 của đề)
 

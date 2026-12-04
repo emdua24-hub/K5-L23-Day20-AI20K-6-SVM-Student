@@ -1,0 +1,17 @@
+# Mặc định: Git tự chuẩn hoá xuống LF trong repo
+* text=auto eol=lf
+
+# File nhị phân — không chuẩn hoá, không diff
+*.jpg   binary
+*.jpeg  binary
+*.png   binary
+*.mp4   binary
+*.mov   binary
+*.pdf   binary
+
+# File dữ liệu — giữ LF để code Python đọc ổn định trên mọi máy
+*.csv   text eol=lf
+*.xml   text eol=lf
+*.json  text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
