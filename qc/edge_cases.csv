@@ -1,1 +1,11 @@
 clip_id,frame,description,P1_label,P2_label,P3_label,type_A_B_C_D,cr_id
+c01,f0-9,lane trang lien bi xe buyt che mot phan,"1 track, ve xuyen qua xe, occluded_by_vehicle=true",,,B,CR-6-01
+c01,f9-17,stop_line bi xe may de len; f9-10 dau trai lan nhe vao o to,"ve xuyen qua xe may, occluded=true, giu lien 1 track",,,B,CR-6-01
+c01,f11-18,"vet trang ben phai, khong chac la vach son hay bong xe buyt",1 track lane,,,C,CR-6-05
+c02,f0-19,1 den tin hieu va 1 bien cam cua lan nguoc chieu,khong gan (da xoa),,,B,CR-6-03
+c02,f0-19,drivable: cat lom quanh taxi va xe may hay ve lien mat duong duoi xe; IAA drivable F1 = 0,"cat lom quanh xe, khong doan duong duoi xe",,ve khac P1 (chua ro chi tiet),B,CR-6-02
+c04,f0-19,hang coc cam va bang CONG TRINH DANG THI CONG lan ra duong,drivable dung o chan hang coc; bang cong trinh khong gan traffic_sign,,,B,CR-6-04
+c04,f0-19,xe chen nhau lam mat duong lo ra thanh nhieu mang roi,moi mang 1 track drivable (3 track),,,B,CR-6-02
+-,-,den hoac bien quay lung ve phia camera,de xuat khong gan,,,B,CR-6-03
+-,-,o du hoac mai che che mat den/bien: dung occluded_by_vehicle hay can thuoc tinh khac,chua chot,,,B,CR-6-06
+-,-,"bang quang cao, bang cong trinh nhin giong bien bao",de xuat khong gan,,,B,CR-6-04
