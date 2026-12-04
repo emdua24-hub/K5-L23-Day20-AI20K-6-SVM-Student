@@ -20,8 +20,8 @@ Trước khi sửa bất cứ file nào, đọc [CONTRIBUTING.md](CONTRIBUTING.m
 
 ## Quy ước đặt tên
 
-- Frame: `<team>_<clip_id>_NNN.jpg` — ví dụ `teamA_c01_001.jpg`
-- Export CVAT: `<team>_<clip>_<nguoigan>.xml` — ví dụ `teamA_c01_ann1.xml`; team-gold: `teamA_c01_gold.xml`
+- Frame: `<clip_id>_NNN.jpg` — ví dụ `c01_001.jpg`
+- Export CVAT: `<clip>_<nguoigan>.xml` — ví dụ `c01_ann1.xml`; team-gold: `c01_gold.xml`
 - `sources.csv`: 12 cột, `overlap=yes` cho đúng 2 clip khó nhất
 
 ## Code cần viết (§11)

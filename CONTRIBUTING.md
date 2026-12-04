@@ -46,12 +46,12 @@ Loại commit: `data` (frame, nguồn), `docs` (guideline, báo cáo), `qc` (phi
 |---|---|---|
 | Video gốc | `vNN.mp4` | `v01.mp4` |
 | Thư mục frame | `frames/cNN/` | `frames/c01/` |
-| Frame | `team6_cNN_III.jpg` (III = 001…020) | `team6_c01_007.jpg` |
+| Frame | `cNN_III.jpg` (III = 001…020) | `c01_007.jpg` |
 | Contact sheet | `contact_sheet_cNN.jpg` | `frames/c01/contact_sheet_c01.jpg` |
-| Export CVAT | `team6_cNN_<nguoigan>.xml` | `team6_c01_ann1.xml` |
-| Team-gold | `team6_cNN_gold.xml` | `team6_c01_gold.xml` |
-| Export Round 1 của overlap clip | thêm hậu tố `_v0` | `team6_c01_ann1_v0.xml` |
-| Task CVAT | `team6_cNN` hoặc `team6_cNN_annK` | `team6_c02_ann3` |
+| Export CVAT | `cNN_<nguoigan>.xml` | `c01_ann1.xml` |
+| Team-gold | `cNN_gold.xml` | `c01_gold.xml` |
+| Export Round 1 của overlap clip | thêm hậu tố `_v0` | `c01_ann1_v0.xml` |
+| Task CVAT | `cNN` hoặc `cNN_annK` | `c02_ann3` |
 
 `ann1` = P1, `ann2` = P2, `ann3` = P3. Giữ số 0 đứng trước (`c01`, không phải `c1`), nếu không CVAT xếp sai thứ tự frame và vi phạm QCD-27.
 
