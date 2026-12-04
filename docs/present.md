@@ -21,6 +21,9 @@ F1 … → … · kappa … → … · ID switch … → … · flicker … → 
 Tổng: 12 edge case · 8 form `CR-6-01`…`CR-6-08` · 0 form bị Reject
 
 ## 5 — Quyết định + bài học
-Release / Hold / Rework — … · Bài học: …
+- **Quyết định: Hold** — Mẫu kiểm Phiếu QC 2 đạt **60 nhãn (≥ 60)**: `0` lỗi nặng, `0/60 = 0.00%` lỗi chính (`≤ 5%`), `18` lỗi nhẹ (`QCV-23` giật `> 10 px`), `0` lỗi dữ liệu (`QCD-25/27`). Tuy nhiên **7 form `CR-6-01`…`CR-6-07` đang chờ coach duyệt** (còn ca mơ hồ chưa chốt) nên áp quy tắc **Hold**, chưa Release.
+- **Đối chiếu `team-gold` (`c01_gold.xml`, `c02_gold.xml` theo v1):** `P1_v0` sát chuẩn nhất (`c01` F1 = `0.959`, `c02` F1 = `1.000`, `0` ID switch); `P2_v0` có `76 + 29 = 105` ID switch so với gold do tạo track rời từng frame; `P3_v0` đạt `0` ID switch nhưng lệch quy ước `drivable` ở `c02` (`F1 = 0.000`) và gắn thêm biển xa/làn ngược chiều.
+- **Rủi ro cần xử lý trước khi Release:** (1) Gán lại `P2` bằng chế độ Track thật ở Round 2 để xóa lỗi `QCV-21` (ID switch); (2) Vẽ lại `drivable` ở `c01`, `c02` theo `CR-6-02` + `CR-6-07` sau khi coach duyệt.
+- **Bài học cốt lõi:** Đo đồng thuận sớm (IAA v0) giúp phát hiện lỗi hệ thống do **thiếu quy tắc** (`drivable` cắt quanh xe, ngưỡng `occluded_by_vehicle`) và **thao tác sai chế độ Track** (`234` ID switch) thay vì sửa cảm tính — mọi quyết định bàn giao phải nói bằng số liệu cụ thể.
 
 Ảnh frame phải làm mờ biển số + mặt người, che toạ độ GPS (QCD-26).
