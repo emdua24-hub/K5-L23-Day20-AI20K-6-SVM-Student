@@ -13,7 +13,10 @@ Quy mô: 14 task CVAT (8 clip riêng + 2 overlap × 3 người) · 200 frame · 
 Quy ước chung: `code/cvat_labels.json` import qua tab Raw cho **mọi** task — khác label config là không đo được đồng thuận
 
 ## 3 — Đồng thuận v0 → v1
-F1 … → … · kappa … → … · ID switch … → … · flicker … → …
+- Cùng bộ 3 người (`P1`, `P2`, `P3`) trên 2 overlap clip (`c01`, `c02` — 6 cặp so sánh, `code/iaa.py`):
+  - **F1**: `drivable` **`0.720 → 0.975`** (`+0.255`) · `traffic_sign` **`0.333 → 0.778`** (`+0.445`) · `stop_line` **`0.670 → 0.864`** (`+0.194`) · `traffic_light` **`0.458 → 0.514`** (`+0.056`) · `lane` `0.864 → 0.765` (riêng cặp `c02 P1–P3` đạt Overall F1 **`0.983`**)
+  - **Độ lệch vạch**: `2.44 px → 3.48 px` (**đạt ≤ 5 px** cả 2 vòng) · **Cohen's kappa TB**: **`0.694 → 0.862`** (`+0.168`; `traffic_light.direction` `0.237 → 1.000`)
+  - **ID switch**: **`234 → 0`** (giảm 100% sau khi P2 gán bằng Track thật) · **Flicker (QCV-22)**: **`0 → 0`** trên cả 6 file
 
 ## 4 — 2 edge case + form
 1. **`drivable` ở `c02`: F1 = 0.000** — P1 cắt lõm quanh taxi/xe máy, P3 vẽ khác → IoU TB `P1–P3` = 0.464, dưới ngưỡng 0.5 ở **cả 20 frame** nên không cặp nào khớp. Loại B (quy tắc thiếu, không phải gán sai). → `CR-6-02` (cắt lõm quanh xe, mặt đường chia mảng thì mỗi mảng 1 track) + `CR-6-07` (biên nằm trên vạch biên, bằng chứng `c10` f0–19: lề rộng 60–90 px, đo chân tường nhảy > 10 px/frame) → chờ coach
