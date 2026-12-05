@@ -8,7 +8,7 @@ Trước khi sửa bất cứ file nào, đọc [CONTRIBUTING.md](CONTRIBUTING.m
 
 | # | File / thư mục | Nội dung | Xong? |
 |---|---|---|---|
-| 1 | `sources.csv` · `contact_sheet.jpg` · `frames/` | Nguồn + giấy phép 10 clip, 10 × 20 = 200 frame | ☐ |
+| 1 | `sources.csv` · `contact_sheet.jpg` · `frames/` | Nguồn + giấy phép 10 clip, 10 × 20 = 200 frame | ☑ |
 | 2 | `docs/guideline_v0.md` · `docs/guideline_v1.md` · `docs/changelog.md` | Guideline 1 trang + nhật ký thay đổi (mỗi dòng có `cr_id`) | ☐ |
 | 3 | `cvat_export/` | CVAT for video 1.1 từng clip; overlap clip: mỗi người 1 file + 1 file team-gold | ☐ |
 | 4 | `docs/iaa_report.md` | Đồng thuận v0 và v1: F1, kappa, ID switch, flicker | ☐ |

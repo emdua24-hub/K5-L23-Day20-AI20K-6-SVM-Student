@@ -9,6 +9,10 @@ Moi clip:
   2. ffmpeg -i frames/cNN/cNN_%03d.jpg -vf tile=5x4 frames/cNN/contact_sheet_cNN.jpg
      Ghep 20 frame thanh luoi 5 cot x 4 hang de xem nhanh ca clip.
 
+Contact sheet chung (--overview): contact_sheet.jpg o goc repo, 10 hang = c01..c10
+(thu tu trong sources.csv), moi hang 5 frame 001/005/010/015/020, moi o 320x180.
+Doc tu frames/ da cat, khong can raw/.
+
 OFFSET = giay bat dau cat TRONG FILE raw (khong phai trong video goc):
   start_time trong sources.csv la moc trong video goc (YouTube). Mot so file raw
   da duoc cat san thanh doan ngan, nen OFFSET lay theo thu tu uu tien tu cot note:
@@ -24,6 +28,7 @@ Dung:
   python code/make_frames.py --dry-run          # chi in lenh, khong chay
   python code/make_frames.py --clips c01 c02    # cat lai 2 clip
   python code/make_frames.py --self-test
+  python code/make_frames.py --overview         # ghep contact_sheet.jpg chung
 Sau khi cat, chay python code/check_data.py de kiem QCD-27.
 """
 
@@ -80,6 +85,47 @@ def build_commands(ffmpeg: str, repo: Path, clip: str, video: str, offset: float
              "-i", pattern, "-vf", "tile=5x4", "-frames:v", "1", "-q:v", "2",
              str(out_dir / f"contact_sheet_{clip}.jpg")]
     return [cut, sheet]
+
+
+OVERVIEW_PICKS = [1, 5, 10, 15, 20]
+CELL_W, CELL_H = 320, 180
+
+
+def build_overview_command(ffmpeg: str, frames: List[Path], out: Path) -> List[str]:
+    """Moi frame 1 input, scale+pad ve CELL_WxCELL_H roi xstack thanh luoi 5 cot."""
+    cols = len(OVERVIEW_PICKS)
+    cmd = [ffmpeg, "-hide_banner", "-loglevel", "error", "-y"]
+    for f in frames:
+        cmd += ["-i", str(f)]
+    cell = (f"scale={CELL_W}:{CELL_H}:force_original_aspect_ratio=decrease,"
+            f"pad={CELL_W}:{CELL_H}:(ow-iw)/2:(oh-ih)/2,setsar=1")
+    parts = [f"[{i}:v]{cell}[v{i}]" for i in range(len(frames))]
+    layout = "|".join(f"{(i % cols) * CELL_W}_{(i // cols) * CELL_H}" for i in range(len(frames)))
+    parts.append("".join(f"[v{i}]" for i in range(len(frames)))
+                 + f"xstack=inputs={len(frames)}:layout={layout}[out]")
+    return cmd + ["-filter_complex", ";".join(parts), "-map", "[out]",
+                  "-frames:v", "1", "-q:v", "2", str(out)]
+
+
+def overview(repo: Path, ffmpeg: str, dry_run: bool) -> int:
+    with open(repo / "sources.csv", newline="", encoding="utf-8") as fh:
+        clips = [r["clip_id"] for r in csv.DictReader(fh)]
+    frames = [repo / "frames" / c / f"{c}_{i:03d}.jpg" for c in clips for i in OVERVIEW_PICKS]
+    missing = [f for f in frames if not f.exists()]
+    if missing:
+        print(f"[LOI] thieu {len(missing)} frame, vd {missing[0]} - chay cat frame truoc")
+        return 1
+    cmd = build_overview_command(ffmpeg, frames, repo / "contact_sheet.jpg")
+    if dry_run:
+        print(subprocess.list2cmdline(cmd))
+        return 0
+    if shutil.which(ffmpeg) is None:
+        print(f"[LOI] Khong tim thay ffmpeg ('{ffmpeg}').")
+        return 1
+    rc = subprocess.run(cmd).returncode
+    print(f"contact_sheet.jpg: {len(clips)} hang ({', '.join(clips)}) x {len(OVERVIEW_PICKS)} frame"
+          if rc == 0 else "[LOI] ffmpeg that bai")
+    return rc
 
 
 def run(repo: Path, clips: Optional[List[str]], ffmpeg: str, dry_run: bool) -> int:
@@ -147,7 +193,11 @@ def _self_test() -> None:
         pass
     cmd = build_commands("ffmpeg", Path("R"), "c01", "v01.mp4", 21)[0]
     assert cmd[cmd.index("-ss") + 1] == "21" and "fps=5,scale=1280:-2" in cmd
-    print("self-test: DAT (to_seconds, raw_offset 3 quy tac, build_commands)")
+    ov = build_overview_command("ffmpeg", [Path(f"f{i}.jpg") for i in range(10)], Path("o.jpg"))
+    fc = ov[ov.index("-filter_complex") + 1]
+    # 10 o, 5 cot: o thu 6 (i=5) xuong hang 2, cot 1 -> toa do 0_180
+    assert ov.count("-i") == 10 and "xstack=inputs=10" in fc and "|0_180|" in fc
+    print("self-test: DAT (to_seconds, raw_offset 3 quy tac, build_commands, overview)")
 
 
 def main(argv: Optional[List[str]] = None) -> int:
@@ -157,10 +207,14 @@ def main(argv: Optional[List[str]] = None) -> int:
     ap.add_argument("--ffmpeg", default="ffmpeg", help="Duong dan ffmpeg (mac dinh: tim trong PATH).")
     ap.add_argument("--dry-run", action="store_true", help="Chi in lenh ffmpeg, khong chay.")
     ap.add_argument("--self-test", action="store_true")
+    ap.add_argument("--overview", action="store_true",
+                    help="Ghep contact_sheet.jpg chung o goc repo tu frames/ da cat.")
     a = ap.parse_args(argv)
     if a.self_test:
         _self_test()
         return 0
+    if a.overview:
+        return overview(a.repo, a.ffmpeg, a.dry_run)
     return run(a.repo, a.clips, a.ffmpeg, a.dry_run)
 
 
