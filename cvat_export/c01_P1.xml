@@ -10,7 +10,7 @@
       <overlap>0</overlap>
       <bugtracker></bugtracker>
       <created>2026-12-04 07:23:04.749520+00:00</created>
-      <updated>2026-12-04 17:03:48.680543+00:00</updated>
+      <updated>2026-12-05 13:23:26.320694+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>19</stop_frame>
@@ -157,7 +157,7 @@ unclear</values>
         </label>
       </labels>
     </task>
-    <dumped>2026-12-04 17:05:03.162172+00:00</dumped>
+    <dumped>2026-12-05 13:23:50.616896+00:00</dumped>
   </meta>
   <track id="0" label="lane" source="manual">
     <polyline frame="0" keyframe="1" outside="0" occluded="0" points="700.00,720.00;662.00,557.00" z_order="0">
@@ -348,146 +348,7 @@ unclear</values>
       <attribute name="direction">left</attribute>
     </box>
   </track>
-  <track id="2" label="traffic_light" source="manual">
-    <box frame="7" keyframe="1" outside="0" occluded="0" xtl="592.00" ytl="349.00" xbr="597.00" ybr="364.00" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">left</attribute>
-    </box>
-    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="590.33" ytl="348.33" xbr="595.67" ybr="363.33" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="color">green</attribute>
-      <attribute name="direction">left</attribute>
-    </box>
-    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="588.11" ytl="347.85" xbr="593.78" ybr="362.85" z_order="0">
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="color">green</attribute>
-      <attribute name="direction">left</attribute>
-    </box>
-    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="587.00" ytl="347.00" xbr="593.00" ybr="362.00" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">left</attribute>
-    </box>
-    <box frame="11" keyframe="0" outside="0" occluded="0" xtl="586.00" ytl="346.50" xbr="591.75" ybr="361.50" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">left</attribute>
-    </box>
-    <box frame="12" keyframe="0" outside="0" occluded="0" xtl="585.00" ytl="346.00" xbr="590.50" ybr="361.00" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">left</attribute>
-    </box>
-    <box frame="13" keyframe="0" outside="0" occluded="0" xtl="584.00" ytl="345.50" xbr="589.25" ybr="360.50" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">left</attribute>
-    </box>
-    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="583.00" ytl="345.00" xbr="588.00" ybr="360.00" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">left</attribute>
-    </box>
-    <box frame="15" keyframe="0" outside="0" occluded="0" xtl="583.00" ytl="344.00" xbr="588.20" ybr="359.40" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">left</attribute>
-    </box>
-    <box frame="16" keyframe="0" outside="0" occluded="0" xtl="583.00" ytl="343.00" xbr="588.40" ybr="358.80" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">left</attribute>
-    </box>
-    <box frame="17" keyframe="0" outside="0" occluded="0" xtl="583.00" ytl="342.00" xbr="588.60" ybr="358.20" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">left</attribute>
-    </box>
-    <box frame="18" keyframe="0" outside="0" occluded="0" xtl="583.00" ytl="341.00" xbr="588.80" ybr="357.60" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">left</attribute>
-    </box>
-    <box frame="19" keyframe="1" outside="0" occluded="0" xtl="583.00" ytl="340.00" xbr="589.00" ybr="357.00" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">left</attribute>
-    </box>
-  </track>
-  <track id="3" label="traffic_light" source="file">
-    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="633.00" ytl="349.00" xbr="638.00" ybr="364.00" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">straight</attribute>
-    </box>
-    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="631.75" ytl="348.50" xbr="637.00" ybr="363.50" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">straight</attribute>
-    </box>
-    <box frame="8" keyframe="0" outside="0" occluded="0" xtl="630.50" ytl="348.00" xbr="636.00" ybr="363.00" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">straight</attribute>
-    </box>
-    <box frame="9" keyframe="0" outside="0" occluded="0" xtl="629.25" ytl="347.50" xbr="635.00" ybr="362.50" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">straight</attribute>
-    </box>
-    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="628.00" ytl="347.00" xbr="634.00" ybr="362.00" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">straight</attribute>
-    </box>
-    <box frame="11" keyframe="0" outside="0" occluded="0" xtl="627.50" ytl="346.50" xbr="633.50" ybr="361.50" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">straight</attribute>
-    </box>
-    <box frame="12" keyframe="0" outside="0" occluded="0" xtl="627.00" ytl="346.00" xbr="633.00" ybr="361.00" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">straight</attribute>
-    </box>
-    <box frame="13" keyframe="0" outside="0" occluded="0" xtl="626.50" ytl="345.50" xbr="632.50" ybr="360.50" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">straight</attribute>
-    </box>
-    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="626.00" ytl="345.00" xbr="632.00" ybr="360.00" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">straight</attribute>
-    </box>
-    <box frame="15" keyframe="0" outside="0" occluded="0" xtl="626.20" ytl="344.00" xbr="632.20" ybr="359.40" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">straight</attribute>
-    </box>
-    <box frame="16" keyframe="0" outside="0" occluded="0" xtl="626.40" ytl="343.00" xbr="632.40" ybr="358.80" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">straight</attribute>
-    </box>
-    <box frame="17" keyframe="0" outside="0" occluded="0" xtl="626.60" ytl="342.00" xbr="632.60" ybr="358.20" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">straight</attribute>
-    </box>
-    <box frame="18" keyframe="0" outside="0" occluded="0" xtl="626.80" ytl="341.00" xbr="632.80" ybr="357.60" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">straight</attribute>
-    </box>
-    <box frame="19" keyframe="1" outside="0" occluded="0" xtl="627.00" ytl="340.00" xbr="633.00" ybr="357.00" z_order="0">
-      <attribute name="color">green</attribute>
-      <attribute name="occluded_by_vehicle">false</attribute>
-      <attribute name="direction">straight</attribute>
-    </box>
-  </track>
-  <track id="4" label="drivable" source="manual">
+  <track id="2" label="drivable" source="manual">
     <polygon frame="0" keyframe="1" outside="0" occluded="0" points="1279.00,614.00;866.00,484.00;814.00,484.00;747.00,521.00;726.00,566.00;494.00,576.00;327.00,719.00;1279.00,719.00" z_order="0">
       <attribute name="surface">asphalt</attribute>
     </polygon>
@@ -549,7 +410,7 @@ unclear</values>
       <attribute name="surface">asphalt</attribute>
     </polygon>
   </track>
-  <track id="5" label="stop_line" source="manual">
+  <track id="3" label="stop_line" source="manual">
     <polyline frame="9" keyframe="1" outside="0" occluded="0" points="282.90,516.40;1029.50,519.40" z_order="0">
       <attribute name="occluded_by_vehicle">true</attribute>
     </polyline>
