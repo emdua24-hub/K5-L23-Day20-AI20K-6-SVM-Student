@@ -4,7 +4,7 @@ Clip chạy thử: `c01` (20 frame)
 
 | Lớp | Model dùng | Chạy được? |
 |---|---|---|
-| traffic_light | traffic_light: pre-label bằng YOLO, vạch kẻ đường / biên đường (c10): heuristic + RANSAC, không có model | có |
+| traffic_light | heuristic + RANSAC, không có model | có |
 
 ## 10 track đầu
 | Track | Lớp | giữ / sửa / xoá |

@@ -3,7 +3,7 @@
 ## 1 — Dữ liệu & pre-label
 Nguồn 10 clip: 0 tự quay / 0 dashcam / 10 CC BY 4.0 (YouTube; 9 Hà Nội, 1 Hải Phòng; 8 ngày gồm 1 âm u mặt ướt, 2 đêm) · loại cảnh (1 clip có thể nhiều loại): đèn 5 · vạch rõ 4 · biển 3 · hẻm 2 · clip đã loại: không có (cả 10 clip đạt yêu cầu ở `raw/README.md` ngay từ đầu)
 Dữ liệu: 10 clip × 20 frame = 200 frame, 5 fps, rộng 1280 px · overlap c01, c02 · kiểm `code/check_data.py`: QCD-25 0 lỗi, QCD-27 0 lỗi (0 frame trùng) · lỗi dữ liệu loại D ghi ở cột `note` của `sources.csv` (7/10 clip: đêm, mặt ướt phản chiếu, bóng đổ giống vạch, đầu xe che khung)
-Model: … · giữ 100% / sửa 0% / xoá 0%
+Model: heuristic + RANSAC, không có model · giữ 100% / sửa 0% / xoá 0%
 
 ## 2 — Quy trình & phân vai
 7 bước: thu thập → guideline v0 → pre-label → gán độc lập → đo đồng thuận → xử lý bất đồng + v1 → kiểm tra + quyết định
